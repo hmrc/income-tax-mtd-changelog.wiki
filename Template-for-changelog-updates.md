@@ -42,7 +42,10 @@ Example
 <details closed>
 <summary>self-assessment-api</summary>
 
-📦 Play 28 and Dependancy upgrades <br>
+📦 Internal changes <br>
+```
+Play 28 and Dependancy upgrades
+```
 🔧 Error status changed <br>
 ```
 Endpoint: List self-employment businesses
