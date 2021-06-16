@@ -1,5 +1,3 @@
-## Archive of changelog updates prior to 16th June 2021:
-
 <details closed>
 <summary>individuals-charges-api</summary>
 
