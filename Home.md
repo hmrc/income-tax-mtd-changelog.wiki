@@ -17,6 +17,8 @@
 📖 Adjusted formatting for Regex in businessId query parameter description. Added Regex to businessId response field description
 ### self-employment-business-api
 📖 Adjusted formatting for the businessId field description
+### individuals-business-eops-api
+📖 Adjusted formatting for Regex in the businessId request field
 </details>
 
 
