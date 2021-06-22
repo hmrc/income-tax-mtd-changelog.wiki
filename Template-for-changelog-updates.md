@@ -1,5 +1,5 @@
 <details closed>
-<summary>DD Month YYYY</summary>
+<summary>Template - DD Month YYYY</summary>
 
 #### Name-of-API `version`
 📦 Title of Non-vendor facing code change <br>
@@ -9,7 +9,7 @@
 </details>
 
 <details closed>
-<summary>01 January 2021</summary>
+<summary>Example - 01 January 2021</summary>
 
 #### example-api `v2.0`
 📦 Dependancy updates <br>
