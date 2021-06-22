@@ -11,6 +11,10 @@
 📖 Removed duplication of Regex in businessId field description
 ### self-assessment-bsas-api
 📖 Adjusted formatting for Regex in businessId field descriptions
+### business-details-api
+📖 Added new text to the businessId field description to account for the change from selfEmploymentId to businessId
+### obligations-api
+📖 Adjusted formatting for Regex in businessId query parameter description. Added Regex to businessId response field description
 </details>
 
 
