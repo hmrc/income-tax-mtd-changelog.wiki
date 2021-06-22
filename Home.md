@@ -15,6 +15,8 @@
 📖 Added new text to the businessId field description to account for the change from selfEmploymentId to businessId
 ### obligations-api
 📖 Adjusted formatting for Regex in businessId query parameter description. Added Regex to businessId response field description
+### self-employment-business-api
+📖 Adjusted formatting for the businessId field description
 </details>
 
 
