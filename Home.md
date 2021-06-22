@@ -3,21 +3,21 @@
 <details closed>
 <summary>21 June 2021</summary>
 
-### self-assessment-api
+#### self-assessment-api `v2.0`
 📖 Added new text to the selfEmploymentId field description to account for the change from selfEmploymentId to businessId
-### individual-calculations-api
+#### individual-calculations-api `v1.0 and v2.0`
 📖 Added new text to the selfEmploymentId field description to account for the change from selfEmploymentId to businessId
-### individual-losses-api
+#### individual-losses-api `v2.0`
 📖 Removed duplication of Regex in businessId field description
-### self-assessment-bsas-api
+#### self-assessment-bsas-api `v2.0`
 📖 Adjusted formatting for Regex in businessId field descriptions
-### business-details-api
+#### business-details-api `v1.0`
 📖 Added new text to the businessId field description to account for the change from selfEmploymentId to businessId
-### obligations-api
+#### obligations-api `v1.0`
 📖 Adjusted formatting for Regex in businessId query parameter description. Added Regex to businessId response field description
-### self-employment-business-api
+#### self-employment-business-api `v1.0`
 📖 Adjusted formatting for the businessId field description
-### individuals-business-eops-api
+#### individuals-business-eops-api `v1.0`
 📖 Adjusted formatting for Regex in the businessId request field
 </details>
 
