@@ -9,9 +9,9 @@
 </summary>
 
 #### self-assessment-api `v2.0`
-📖 Upgraded API to Play! Framework version 2.8
+📦 Upgraded API to Play! Framework version 2.8
 #### self-assessment-api-legacy `v2.0`
-📖 Upgraded API to Play! Framework version 2.8
+📦 Upgraded API to Play! Framework version 2.8
 </details>
 
 <hr />
