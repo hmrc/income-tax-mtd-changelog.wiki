@@ -16,6 +16,7 @@
 🎉 Title of New feature released - `environment`<br>
 </details>
 
+<hr />
 
 ## Example
 
