@@ -1,7 +1,34 @@
 # Income Tax (Making Tax Digital) Changelog
 
 <details closed>
-<summary>21 June 2021</summary>
+<summary>
+<b>23 June 2021</b>
+
+- self-assessment-api
+- self-assessment-api-legacy
+</summary>
+
+#### self-assessment-api `v2.0`
+📖 Upgraded API to Play! Framework version 2.8
+#### self-assessment-api-legacy `v2.0`
+📖 Upgraded API to Play! Framework version 2.8
+</details>
+
+<hr />
+
+<details closed>
+<summary>
+<b>21 June 2021</b>
+
+- self-assessment-api
+- individual-calculations-api
+- individual-losses-api
+- self-assessment-bsas-api
+- business-details-api
+- obligations-api
+- self-employment-business-api
+- individuals-business-eops-api
+</summary>
 
 #### self-assessment-api `v2.0`
 📖 Added new text to the selfEmploymentId field description to account for the change from selfEmploymentId to businessId
@@ -21,6 +48,6 @@
 📖 Adjusted formatting for Regex in the businessId request field
 </details>
 
-
+<hr />
 
 [Archive of changelog updates prior to 16th June 2021](https://github.com/hmrc/income-tax-mtd-changelog/wiki/Archive-of-changelog-updates-prior-to-16th-June-2021)
