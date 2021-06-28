@@ -5,7 +5,20 @@
 <b>28 June 2021</b>
 
 - mtd-charitable-giving
+- mtd-property
 
+</summary>
+
+#### mtd-charitable-giving
+📦 Upgraded API to Play! Framework version 2.8
+#### mtd-property
+📦 Upgraded API to Play! Framework version 2.8
+
+</details>
+
+<hr />
+
+<details closed>
 <summary>
 <b>23 June 2021</b>
 
