@@ -6,12 +6,15 @@
 
 - mtd-charitable-giving
 - mtd-property
+- obligations-api
 
 </summary>
 
 #### mtd-charitable-giving
 📦 Upgraded API to Play! Framework version 2.8
 #### mtd-property
+📦 Upgraded API to Play! Framework version 2.8
+#### obligations-api
 📦 Upgraded API to Play! Framework version 2.8
 
 </details>
