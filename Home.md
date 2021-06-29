@@ -2,6 +2,21 @@
 
 <details closed>
 <summary>
+<b>29 June 2021</b>
+
+- mtd-savings-accounts
+
+</summary>
+
+#### mtd-savings-accounts
+📦 Upgraded API to Play! Framework version 2.8
+
+</details>
+
+<hr />
+
+<details closed>
+<summary>
 <b>28 June 2021</b>
 
 - mtd-charitable-giving
