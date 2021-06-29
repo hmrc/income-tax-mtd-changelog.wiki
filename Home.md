@@ -7,6 +7,7 @@
 - mtd-charitable-giving
 - mtd-property
 - obligations-api
+- mtd-dividends-income
 
 </summary>
 
@@ -15,6 +16,8 @@
 #### mtd-property
 📦 Upgraded API to Play! Framework version 2.8
 #### obligations-api
+📦 Upgraded API to Play! Framework version 2.8
+#### mtd-dividends-income
 📦 Upgraded API to Play! Framework version 2.8
 
 </details>
