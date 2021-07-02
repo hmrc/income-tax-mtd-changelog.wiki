@@ -2,6 +2,21 @@
 
 <details closed>
 <summary>
+<b>2 July 2021</b>
+
+- self-assessment-biss-api
+
+</summary>
+
+#### self-assessment-biss-api
+📦 Upgraded API to Play! Framework version 2.8
+
+</details>
+
+<hr />
+
+<details closed>
+<summary>
 <b>29 June 2021</b>
 
 - mtd-savings-accounts
