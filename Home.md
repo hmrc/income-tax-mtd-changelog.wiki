@@ -11,10 +11,10 @@
 #### self-assessment-api
 **⛔️ Deprecation of four endpoints** `Endpoint Deprecation` `v2.0` `No Longer Available in Sandbox and Production`
 * The following endpoints have been deprecated and are no longer available in Sandbox and Production:
-  * **List all self-employment businesses** - replaced by the [business-details-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/business-details-api/1.0).
-  * **Get a self-employment business** - replaced by the [business-details-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/business-details-api/1.0).
-  * **Retrieve self-employment business obligations** - replaced by the [obligations-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/obligations-api/1.0).
-  * **Retrieve End of Period Statement Obligations for a Self-Employment Business** - replaced by the [obligations-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/obligations-api/1.0).
+  * **List all self-employment businesses** - replaced by the [business-details-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/business-details-api/1.0)
+  * **Get a self-employment business** - replaced by the [business-details-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/business-details-api/1.0)
+  * **Retrieve self-employment business obligations** - replaced by the [obligations-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/obligations-api/1.0)
+  * **Retrieve End of Period Statement Obligations for a Self-Employment Business** - replaced by the [obligations-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/obligations-api/1.0)
 * The above endpoints now return 410 Gone.
 
 </details>
