@@ -2,6 +2,22 @@
 
 <details closed>
 <summary>
+<b>8 July 2021</b>
+
+- self-assessment-api
+
+</summary>
+
+#### self-assessment-api
+**⛔️ Deprecation of endpoint** `Endpoint Deprecation` `v2.0` `No Longer Available in Sandbox and Production`
+* The following endpoints have been deprecated and are no longer available in Sandbox and Production:
+  * **Retrieve crystallisation obligations** - replaced by the [obligations-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/obligations-api/1.0)
+</details>
+
+***
+
+<details closed>
+<summary>
 <b>6 July 2021</b>
 
 - self-assessment-api
