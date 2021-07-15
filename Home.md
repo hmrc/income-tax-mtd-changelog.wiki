@@ -2,6 +2,31 @@
 
 <details closed>
 <summary>
+<b>15 July 2021</b>
+
+- individuals-income-received-api
+
+</summary>
+
+#### individuals-income-received-api
+**New Endpoints Added** `CGT` `v1.0` `Now Available in Sandbox`
+* The following endpoints have been added and are now available to use in Sandbox:
+  * **Delete 'Report and Pay Capital Gains Tax on residential property' Overrides [test only]**
+  * **Retrieve Other Capital Gains and Disposals [test only]**
+  * **Create and Amend Other Capital Gains and Disposals [test only]**
+  * **Delete Other Capital Gains and Disposals [test only]**
+
+* The following endpoints have been documented in Sandbox, but aren't yet available to use:
+  * **Create and Amend 'Report and Pay Capital Gains Tax on Property' Overrides [test only]**
+
+The documentation for these new resources can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
+</details>
+
+***
+
+<details closed>
+
+<summary>
 <b>8 July 2021</b>
 
 - self-assessment-api
