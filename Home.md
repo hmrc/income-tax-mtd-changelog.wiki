@@ -19,6 +19,9 @@
   * **summary.totalTaxDeductedBeforeCodingOut**
   * **summary.saUnderpaymentsCodedOut**
 
+* The following fields have been added to Retrieve Self Assessment Tax Calculation Taxable Income:
+  * **detail.payPensionsProfit.tipsIncome**
+
 The documentation for these new fields can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
 </details>
 
