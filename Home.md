@@ -10,15 +10,14 @@
 
 #### individual-calculations-api
 :wrench: **New Fields Added** `v2.0` `Deployed to Production`
-* The following fields have been added to Retrieve Self Assessment Tax Calculation End Of Year Estimates:
-  * **totalTaxDeductedBeforeCodingOut**
-  * **saUnderpaymentsCodedOut**
-```
-    "summary": {
-      "totalTaxDeductedBeforeCodingOut": 5000.99,
-      "saUnderpaymentsCodedOut": 4142.41
-    }
-```
+* The following fields have been added to Retrieve Self Assessment Tax Calculation End Of Year Estimate:
+  * **summary.totalTaxDeductedBeforeCodingOut**
+  * **summary.saUnderpaymentsCodedOut**
+
+* The following fields have been added to Retrieve Self Assessment Tax Calculation Income Tax and NICs Calculated:
+  * **summary.incomeTax.payeUnderpaymentsCodedOut**
+  * **summary.totalTaxDeductedBeforeCodingOut**
+  * **summary.saUnderpaymentsCodedOut**
 
 The documentation for these new fields can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
 </details>
