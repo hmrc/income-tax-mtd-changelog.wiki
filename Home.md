@@ -2,6 +2,25 @@
 
 <details closed>
 <summary>
+<b>21 July 2021</b>
+
+- individual-calculations-api
+
+</summary>
+
+#### individual-calculations-api
+**New Fields Added to EOPS** `v2.0` `Now Available in Sandbox`
+* The following fields have been added to Retrieve Self Assessment Tax Calculation End Of Year Estimates:
+  * **totalTaxDeductedBeforeCodingOut**
+  * **saUnderpaymentsCodedOut**
+
+The documentation for these new fields can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+</details>
+
+***
+
+<details closed>
+<summary>
 <b>20 July 2021</b>
 
 - individuals-income-received-api
