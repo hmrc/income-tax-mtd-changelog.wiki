@@ -15,7 +15,7 @@
 #### income-tax-mtd-end-to-end-service-guide
 📦 Upgraded API to Play! Framework version 2.8
 #### individuals-income-received-api
-🎉 New Endpoint Added** `CGT` `v1.0` `Now Available in Sandbox`
+🎉 **New Endpoint Added** `CGT` `v1.0` `Now Available in Sandbox`
 * The following endpoint has been added and is now available to use in Sandbox:
   * **Retrieve all CGT Residential Property Disposal Submissions (non-PPD and PPD) [test only]**
 
@@ -60,7 +60,7 @@ The documentation for these new fields can be found on the [developer hub](https
 </summary>
 
 #### individuals-income-received-api
-🎉 New Endpoints Added** `CGT` `v1.0` `Now Available in Sandbox`
+🎉 **New Endpoints Added** `CGT` `v1.0` `Now Available in Sandbox`
 * The following endpoints have been added and are now available to use in Sandbox:
   * **Create and Amend 'Report and Pay Capital Gains Tax on Property' Overrides [test only]**
   * **Delete 'Report and Pay Capital Gains Tax on residential property' Overrides [test only]**
