@@ -1,30 +1,12 @@
 # Income Tax (Making Tax Digital) Changelog
 
-***
-
-<details closed>
-<summary>
-<b>22 July 2021</b>
-
-- individuals-income-received-api
-
-</summary>
-
-#### individuals-income-received-api
-**New Endpoint Added** `CGT` `v1.0` `Now Available in Sandbox`
-* The following endpoint has been added and is now available to use in Sandbox:
-  * **Retrieve all CGT Residential Property Disposal Submissions (non-PPD and PPD) [test only]**
-
-The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
-</details>
-
-***
 <details closed>
 <summary>
 <b>22 July 2021</b>
 
 - vat-service-guide
 - income-tax-mtd-end-to-end-service-guide
+- individuals-income-received-api
 
 </summary>
 
@@ -32,7 +14,12 @@ The documentation for these new resources can be found on the [developer hub](ht
 📦 Upgraded API to Play! Framework version 2.8
 #### income-tax-mtd-end-to-end-service-guide
 📦 Upgraded API to Play! Framework version 2.8
+#### individuals-income-received-api
+**New Endpoint Added** `CGT` `v1.0` `Now Available in Sandbox`
+* The following endpoint has been added and is now available to use in Sandbox:
+  * **Retrieve all CGT Residential Property Disposal Submissions (non-PPD and PPD) [test only]**
 
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
 </details>
 
 ***
