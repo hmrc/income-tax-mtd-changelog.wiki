@@ -1,3 +1,5 @@
+# Income Tax (Making Tax Digital) Changelog
+
 ***
 
 <details closed>
@@ -17,9 +19,6 @@ The documentation for these new resources can be found on the [developer hub](ht
 </details>
 
 ***
-
-# Income Tax (Making Tax Digital) Changelog
-
 <details closed>
 <summary>
 <b>22 July 2021</b>
@@ -60,7 +59,7 @@ The documentation for these new resources can be found on the [developer hub](ht
 * The following field has been added to Retrieve Self Assessment Tax Calculation Taxable Income:
   * **detail.payPensionsProfit.tipsIncome**
 
-The documentation for these new fields can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+The documentation for these new fields can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
 </details>
 
 ***
@@ -82,7 +81,7 @@ The documentation for these new fields can be found on the [developer hub](https
   * **Create and Amend Other Capital Gains and Disposals [test only]**
   * **Delete Other Capital Gains and Disposals [test only]**
 
-The documentation for these new resources can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
 </details>
 
 ***
