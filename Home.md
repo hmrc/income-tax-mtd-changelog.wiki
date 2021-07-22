@@ -2,6 +2,21 @@
 
 <details closed>
 <summary>
+<b>22 July 2021</b>
+
+- vat-service-guide
+
+</summary>
+
+#### vat-service-guide
+📦 Upgraded API to Play! Framework version 2.8
+
+</details>
+
+***
+
+<details closed>
+<summary>
 <b>21 July 2021</b>
 
 - individual-calculations-api
