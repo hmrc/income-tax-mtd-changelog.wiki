@@ -5,9 +5,12 @@
 <b>22 July 2021</b>
 
 - vat-service-guide
+- income-tax-mtd-end-to-end-service-guide
 
 </summary>
 
+#### vat-service-guide
+📦 Upgraded API to Play! Framework version 2.8
 #### vat-service-guide
 📦 Upgraded API to Play! Framework version 2.8
 
