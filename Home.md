@@ -60,7 +60,7 @@ The documentation for these new fields can be found on the [developer hub](https
 </summary>
 
 #### individuals-income-received-api
-**New Endpoints Added** `CGT` `v1.0` `Now Available in Sandbox`
+🎉 New Endpoints Added** `CGT` `v1.0` `Now Available in Sandbox`
 * The following endpoints have been added and are now available to use in Sandbox:
   * **Create and Amend 'Report and Pay Capital Gains Tax on Property' Overrides [test only]**
   * **Delete 'Report and Pay Capital Gains Tax on residential property' Overrides [test only]**
