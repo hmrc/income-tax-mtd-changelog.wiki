@@ -12,7 +12,7 @@
 
 #### individuals-income-received-api
 **New Endpoint Added** `CGT` `v1.0` `Now Available in Sandbox`
-* The following endpoints have been added and are now available to use in Sandbox:
+* The following endpoint has been added and is now available to use in Sandbox:
   * **Retrieve all CGT Residential Property Disposal Submissions (non-PPD and PPD) [test only]**
 
 The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
@@ -30,7 +30,7 @@ The documentation for these new resources can be found on the [developer hub](ht
 
 #### vat-service-guide
 📦 Upgraded API to Play! Framework version 2.8
-#### vat-service-guide
+#### income-tax-mtd-end-to-end-service-guide
 📦 Upgraded API to Play! Framework version 2.8
 
 </details>
