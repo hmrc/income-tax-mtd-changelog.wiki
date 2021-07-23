@@ -2,6 +2,22 @@
 
 <details closed>
 <summary>
+<b>23 July 2021</b>
+
+- individuals-income-received-api
+
+</summary>
+
+#### individuals-income-received-api
+🎉 **New Endpoint Added** `CGT` `v1.0` `Now Available in Sandbox`
+* The following endpoint has been added and is now available to use in Sandbox:
+  * **Delete CGT (non-PPD) [test only]**
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
+</details>
+
+***
+<details closed>
+<summary>
 <b>22 July 2021</b>
 
 - vat-service-guide
