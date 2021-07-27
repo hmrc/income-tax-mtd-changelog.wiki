@@ -4,6 +4,19 @@
 <summary>
 <b>23 July 2021</b>
 
+ vat-api
+
+</summary>
+
+#### vat-api
+📦 Upgraded API to Play! Framework version 2.8
+</details>
+
+***
+<details closed>
+<summary>
+<b>23 July 2021</b>
+
 - individuals-income-received-api
 
 </summary>
