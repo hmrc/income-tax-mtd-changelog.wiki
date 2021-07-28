@@ -91,7 +91,7 @@ The documentation for these new resources can be found on the [developer hub](ht
 </summary>
 
 #### individual-calculations-api
-:wrench: **New Fields Added** `v2.0` `Deployed to Production`
+:wrench: **New Fields Added** `v2.0` `Deployed to Sandbox`
 * The following fields have been added to Retrieve Self Assessment Tax Calculation End Of Year Estimate:
   * **summary.totalTaxDeductedBeforeCodingOut**
   * **summary.saUnderpaymentsCodedOut**
