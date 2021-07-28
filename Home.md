@@ -2,6 +2,19 @@
 
 <details closed>
 <summary>
+<b>28 July 2021</b>
+
+-mtd-self-employment
+
+</summary>
+
+#### mtd-self-employment
+📦 Upgraded API to Play! Framework version 2.8
+</details>
+
+***
+<details closed>
+<summary>
 <b>23 July 2021</b>
 
 - vat-api
