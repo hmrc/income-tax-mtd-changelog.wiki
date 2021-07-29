@@ -2,6 +2,19 @@
 
 <details closed>
 <summary>
+<b>29 July 2021</b>
+
+- self-assessment-bsas-api
+
+</summary>
+
+#### self-assessment-bsas-api
+📦 Upgraded API to Play! Framework version 2.8
+</details>
+
+***
+<details closed>
+<summary>
 <b>28 July 2021</b>
 
 - individuals-income-received-api
