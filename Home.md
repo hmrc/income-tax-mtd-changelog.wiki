@@ -1,5 +1,23 @@
 # Income Tax (Making Tax Digital) Changelog
 
+***
+<details closed>
+<summary>
+<b>28 July 2021</b>
+
+- individuals-income-received-api
+
+</summary>
+
+#### individuals-income-received-api
+🎉 **New Endpoint Added** `CGT` `v1.0` `Now Available in Sandbox`
+* The following endpoint has been added and is now available to use in Sandbox:
+  * **Retrieve Non-PAYE employment income [test only]**
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
+</details>
+
+***
+
 <details closed>
 <summary>
 <b>29 July 2021</b>
