@@ -10,7 +10,7 @@
 </summary>
 
 #### individuals-income-received-api
-🎉 **New Endpoint Added** `CGT` `v1.0` `Now Available in Sandbox`
+🎉 **New Endpoint Added** `Non-PAYE` `v1.0` `Now Available in Sandbox`
 * The following endpoint has been added and is now available to use in Sandbox:
   * **Retrieve Non-PAYE employment income [test only]**
 The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
