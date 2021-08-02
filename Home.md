@@ -7,6 +7,7 @@
 <b>2 August 2021</b>
 
 - self-assessment-api
+- individuals-income-received-api
 
 </summary>
 
@@ -16,9 +17,15 @@
 * List all non-FHL UK property update periods
 * List all FHL UK property update periods
 
+#### individuals-income-received-api
+🎉 **New Endpoint Added** `Non-PAYE` `v1.0` `Now Available in Sandbox`
+* The following endpoint has been added and is now available to use in Sandbox:
+  * **Delete non-PAYE employment income [test-only]** The documentation for these new resources can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
+
 </details>
 
 ***
+
 <details closed>
 <summary>
 <b>30 July 2021</b>
