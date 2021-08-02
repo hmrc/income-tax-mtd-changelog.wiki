@@ -1,6 +1,24 @@
 # Income Tax (Making Tax Digital) Changelog
 
 ***
+
+<details closed>
+<summary>
+<b>2 August 2021</b>
+
+- self-assessment-api
+
+</summary>
+
+#### self-assessment-api
+📖 Documentation updated for `id` response field, for following endpoints. There is no change in behaviour. `v2.0` [Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-api/2.0)
+* List all self-employment update periods
+* List all non-FHL UK property update periods
+* List all FHL UK property update periods
+
+</details>
+
+***
 <details closed>
 <summary>
 <b>30 July 2021</b>
