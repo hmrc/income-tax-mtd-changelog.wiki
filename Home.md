@@ -18,9 +18,11 @@
 * List all FHL UK property update periods
 
 #### individuals-income-received-api
-🎉 **New Endpoint Added** `Non-PAYE` `v1.0` `Now Available in Sandbox`
-* The following endpoint has been added and is now available to use in Sandbox:
-  * **Delete non-PAYE employment income [test-only]** The documentation for these new resources can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
+🎉 **New Endpoints Added** `Non-PAYE` `v1.0` `Now Available in Sandbox`
+* The following endpoints habve been added and are now available to use in Sandbox:
+  * **Delete non-PAYE employment income [test-only]**
+  * **Create and Amend non-PAYE employment income [test-only]**  
+The documentation for these new resources can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
 
 </details>
 
