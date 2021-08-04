@@ -4,6 +4,28 @@
 
 <details closed>
 <summary>
+<b>4 August 2021</b>
+
+- individual-calculations-api
+
+</summary>
+
+#### individual-calculations-api
+:wrench: **New Fields Added** `v2.0` `Deployed to Sandbox`
+* The following optional fields have been added to Retrieve Self Assessment Tax Calculation End Of Year Estimate response:
+  * **summary.cgtAmount**
+  * **summary.incomeTaxNicAndCgtAmount**
+* The following optional field has been added to Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs response:
+  * **detail.cgtLossSetAgainstInYearGeneralIncome**
+
+The documentation for these changes can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+
+</details>
+
+***
+
+<details closed>
+<summary>
 <b>2 August 2021</b>
 
 - self-assessment-api
