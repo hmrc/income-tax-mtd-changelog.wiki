@@ -4,6 +4,25 @@
 
 <details closed>
 <summary>
+<b>5 August 2021</b>
+
+- individual-calculations-api
+
+</summary>
+
+#### individual-calculations-api
+:wrench: **New Field Added** `v2.0` `Deployed to Sandbox`
+* The following optional field has been added to Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs response:
+  * **detail.reliefs.topSlicingRelief**
+
+The documentation for this change can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+
+</details>
+
+***
+
+<details closed>
+<summary>
 <b>4 August 2021</b>
 
 - individual-calculations-api
