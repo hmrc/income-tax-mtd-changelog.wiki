@@ -3,6 +3,7 @@
 ***
 
 <details closed>
+
 <summary>
 <b>10 August 2021</b>
 
@@ -13,12 +14,12 @@
 #### self-assessment-accounts-api
 :wrench: **New Fields Added** `v1.0` `Deployed to Sandbox`
 * The following optional fields have been added to List self assessment transactions response:
-  * **transactionItem.accruingInterestAmount**
-  * **transactionItem.interestRate**
-  * **transactionItem.interestFromDate**
-  * **transactionItem.interestEndDate**
-  * **transactionItem.latePaymentInterestAmount**
-  * **transactionItem.interestOutstandingAmount**
+  * **transactions.accruingInterestAmount**
+  * **transactions.interestRate**
+  * **transactions.interestFromDate**
+  * **transactions.interestEndDate**
+  * **transactions.latePaymentInterestAmount**
+  * **transactions.interestOutstandingAmount**
 
 The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-accounts-api/1.0)
 
