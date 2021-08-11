@@ -47,32 +47,19 @@
   * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.cgtTaxBands.name**
   * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.totalTaxBands**
 
-  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.gainsIncome**
-  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.gainsIncome**
-  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.gainsIncome**
-  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.gainsIncome**
-  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.gainsIncome**
-
-
-      "otherGains": {
-        "gainsIncome": 12500.99,
-        "lossesBroughtForward": 500.99,
-        "lossesArisingThisYear": 200.50,
-        "gainsAfterLosses": 200.99,
-        "attributedGains": 110.99,
-        "netGains": 250.99,
-        "annualExemptionAmount": 500.99,
-        "taxableGains": 100.99,
-        "cgtTaxBands": [
-          {
-            "name": "lowerRate",
-            "rate": 10.55,
-            "income": 110.99,
-            "taxAmount": 500.99
-          }
-        ],
-        "totalTaxAmount": 500.99
-      }
+  * **details.capitalGainsTax.otherGains.gainsIncome**
+  * **details.capitalGainsTax.otherGains.lossesBroughtForward**
+  * **details.capitalGainsTax.otherGains.lossesArisingThisYear**
+  * **details.capitalGainsTax.otherGains.gainsAfterLosses**
+  * **details.capitalGainsTax.otherGains.attributedGains**
+  * **details.capitalGainsTax.otherGains.netGains**
+  * **details.capitalGainsTax.otherGains.annualExemptionAmount**
+  * **details.capitalGainsTax.otherGains.taxableGains**
+  * **details.capitalGainsTax.otherGains.cgtTaxBands.name**
+  * **details.capitalGainsTax.otherGains.cgtTaxBands.rate**
+  * **details.capitalGainsTax.otherGains.cgtTaxBands.income**
+  * **details.capitalGainsTax.otherGains.cgtTaxBands.taxAmount**
+  * **details.capitalGainsTax.otherGains.totalTaxAmount**
 
 The documentation for these changes can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
 
