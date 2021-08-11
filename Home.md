@@ -1,5 +1,83 @@
 # Income Tax (Making Tax Digital) Changelog
 
+
+<details closed>
+
+<summary>
+<b>11 August 2021</b>
+
+- individual-calculations-api
+
+</summary>
+
+#### individual-calculations-api
+:wrench: **New Fields Added** `v2.0` `Deployed to Sandbox`
+* The following optional fields have been added to Retrieve Self Assessment Tax Calculation Income Tax and Nics response:
+  * **summary.capitalGainsTax.totalCapitalGainsIncome**
+  * **summary.capitalGainsTax.annualExemptionAmount**
+  * **summary.capitalGainsTax.totalTaxableGains**
+  * **summary.capitalGainsTax.capitalGainsTaxAmount**
+  * **summary.capitalGainsTax.adjustments**
+  * **summary.capitalGainsTax.adjustedCapitalGainsTax**
+  * **summary.capitalGainsTax.foreignTaxCreditRelief**
+  * **summary.capitalGainsTax.capitalGainsTaxAfterFTCR**
+  * **summary.capitalGainsTax.taxOnGainsAlreadyPaid**
+  * **summary.capitalGainsTax.capitalGainsTaxDue**
+  * **summary.capitalGainsTax.capitalGainsOverpaid**
+
+  * **details.capitalGainsTax.businessAssetsDisposalsAndInvestorsRel.gainsIncome**
+  * **details.capitalGainsTax.businessAssetsDisposalsAndInvestorsRel.lossesBroughtForward**
+  * **details.capitalGainsTax.businessAssetsDisposalsAndInvestorsRel.lossesArisingThisYear**
+  * **details.capitalGainsTax.businessAssetsDisposalsAndInvestorsRel.gainsAfterLosses**
+  * **details.capitalGainsTax.businessAssetsDisposalsAndInvestorsRel.annualExemptionAmount**
+  * **details.capitalGainsTax.businessAssetsDisposalsAndInvestorsRel.taxableGains**
+  * **details.capitalGainsTax.businessAssetsDisposalsAndInvestorsRel.rate**
+  * **details.capitalGainsTax.businessAssetsDisposalsAndInvestorsRel.taxAmount**
+
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.gainsIncome**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.lossesBroughtForward**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.lossesArisingThisYear**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.gainsAfterLosses**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.annualExemptionAmount**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.taxableGains**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.cgtTaxBands.name**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.cgtTaxBands.rate**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.cgtTaxBands.income**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.cgtTaxBands.taxAmount**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.cgtTaxBands.name**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.totalTaxBands**
+
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.gainsIncome**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.gainsIncome**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.gainsIncome**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.gainsIncome**
+  * **details.capitalGainsTax.residentialPropertyAndCarriedInterest.gainsIncome**
+
+
+      "otherGains": {
+        "gainsIncome": 12500.99,
+        "lossesBroughtForward": 500.99,
+        "lossesArisingThisYear": 200.50,
+        "gainsAfterLosses": 200.99,
+        "attributedGains": 110.99,
+        "netGains": 250.99,
+        "annualExemptionAmount": 500.99,
+        "taxableGains": 100.99,
+        "cgtTaxBands": [
+          {
+            "name": "lowerRate",
+            "rate": 10.55,
+            "income": 110.99,
+            "taxAmount": 500.99
+          }
+        ],
+        "totalTaxAmount": 500.99
+      }
+
+The documentation for these changes can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+
+</details>
+
 ***
 
 <details closed>
