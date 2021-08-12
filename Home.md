@@ -1,5 +1,20 @@
 # Income Tax (Making Tax Digital) Changelog
 
+<details closed>
+<summary>
+<b> 12 August 2021</b>
+
+- individuals-disclosures-api
+
+</summary>
+
+#### individuals-disclosures-api
+🎉 **New Endpoint Added** `Create Marriage Allowance` `v1.0` `Now Available in Sandbox`
+* The following endpoint has been added and is now available to use in Sandbox:
+  * **Create Marriage Allowance **
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-disclosures-api/1.0)
+</details>
+
 
 <details closed>
 
