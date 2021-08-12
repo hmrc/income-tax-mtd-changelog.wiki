@@ -11,13 +11,13 @@
 #### individuals-disclosures-api
 🎉 **New Endpoint Added** `Create Marriage Allowance` `v1.0` `Now Available in Sandbox`
 * The following endpoint has been added and is now available to use in Sandbox:
-  * **Create Marriage Allowance **
+  * **Create Marriage Allowance**  
 The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-disclosures-api/1.0)
 </details>
 
+ ***
 
 <details closed>
-
 <summary>
 <b>11 August 2021</b>
 
