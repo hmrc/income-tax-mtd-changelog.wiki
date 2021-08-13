@@ -24,7 +24,7 @@ The documentation for these new resources can be found on the [developer hub](ht
   * **details.allowancesAndDeductions.marriageAllowanceTransferOut.personalAllowanceBeforeTransferOut**
   * **details.allowancesAndDeductions.marriageAllowanceTransferOut.transferredOutAmount**
 
-The documentation for this change can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
 
 </details>
 
