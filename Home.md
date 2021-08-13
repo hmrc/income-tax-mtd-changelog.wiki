@@ -5,6 +5,7 @@
 <b> 12 August 2021</b>
 
 - individuals-disclosures-api
+- individual-calculations-api
 
 </summary>
 
@@ -13,6 +14,18 @@
 * The following endpoint has been added and is now available to use in Sandbox:
   * **Create Marriage Allowance**  
 The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-disclosures-api/1.0)
+
+#### individual-calculations-api
+:wrench: **New Object and Fields Added** `v2.0` `Deployed to Sandbox`
+* The following optional object has been added to Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs response:
+  * **details.allowancesAndDeductions.marriageAllowanceTransferOut**
+
+* The following mandatory fields have been added to Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs response:
+  * **details.allowancesAndDeductions.marriageAllowanceTransferOut.personalAllowanceBeforeTransferOut**
+  * **details.allowancesAndDeductions.marriageAllowanceTransferOut.transferredOutAmount**
+
+The documentation for this change can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+
 </details>
 
  ***
