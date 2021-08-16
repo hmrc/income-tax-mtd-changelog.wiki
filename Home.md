@@ -5,7 +5,6 @@
 <b> 16 August 2021</b>
 
 - individual-calculations-api
-- individuals-calculations
 
 </summary>
 
