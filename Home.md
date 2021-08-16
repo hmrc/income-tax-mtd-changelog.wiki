@@ -2,6 +2,29 @@
 
 <details closed>
 <summary>
+<b> 16 August 2021</b>
+
+- individual-calculations-api
+- individuals-calculations
+
+</summary>
+
+#### individual-calculations-api
+:wrench: **New Object and Fields Added** `v2.0` `Deployed to Sandbox`
+* The following optional object has been added to Retrieve Self Assessment tax calculation income tax NICs calculated response:
+  * **calculation.marriageAllowanceTransferredIn**
+* The following optional fields have been added to Retrieve Self Assessment tax calculation income tax NICs calculated response:
+  * **detail.marriageAllowanceTransferredIn.amount**
+  * **detail.marriageAllowanceTransferredIn.rate**
+
+The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+
+</details>
+
+***
+
+<details closed>
+<summary>
 <b> 12 August 2021</b>
 
 - individuals-disclosures-api
