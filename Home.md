@@ -12,6 +12,7 @@
   * **taxCodeComponents.selfAssessmentUnderpayment[].id**
   * **taxCodeComponents.payeUnderpayment[].id**
   * **taxCodeComponents.debt[].id**
+  * **taxCodeComponents.inYearAdjustment.id**
 
 #### self-assessment-accounts-api
 :wrench: **Id Field Updated Added** `v2.0` `Deployed to Sandbox`
