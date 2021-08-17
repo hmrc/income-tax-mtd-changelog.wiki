@@ -14,10 +14,10 @@
   * **taxCodeComponents.debt[].id**
   * **taxCodeComponents.inYearAdjustment.id**
 
-unmatchedCustomerSubmissions.selfAssessmentUnderpayment[].id
-unmatchedCustomerSubmissions.payeUnderpayment[].id
-unmatchedCustomerSubmissions.debt[].id
-unmatchedCustomerSubmissions.inYearAdjustment.id
+  * **unmatchedCustomerSubmissions.selfAssessmentUnderpayment[].id**
+  * **unmatchedCustomerSubmissions.payeUnderpayment[].id**
+  * **unmatchedCustomerSubmissions.debt[].id**
+  * **unmatchedCustomerSubmissions.inYearAdjustment.id**
 
 The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-accounts-api/1.0)
 
