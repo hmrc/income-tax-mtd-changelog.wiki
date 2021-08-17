@@ -1,10 +1,10 @@
 # Income Tax (Making Tax Digital) Changelog
 
-
+***
 
 <details closed>
 <summary>
-<b> 16 August 2021</b>
+<b> 17 August 2021</b>
 
 - self-assessment-accounts-api
 
