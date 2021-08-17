@@ -6,6 +6,8 @@
 <summary>
 <b> 17 August 2021</b>
 
+</summary>
+
 - self-assessment-accounts-api
 
 #### self-assessment-accounts-api
@@ -21,8 +23,6 @@
   * **unmatchedCustomerSubmissions.inYearAdjustment.id**
 
 The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-accounts-api/1.0)
-
-</summary>
 
 </details>
 
