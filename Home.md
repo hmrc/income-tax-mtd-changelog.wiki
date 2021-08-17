@@ -2,22 +2,9 @@
 
 <details closed>
 <summary>
-<b> 16 August 2021</b>
+<b> 17 August 2021</b>
 
-- individual-calculations-api
 - self-assessment-accounts-api
-
-</summary>
-
-#### individual-calculations-api
-:wrench: **New Object and Fields Added** `v2.0` `Deployed to Sandbox`
-* The following optional object has been added to Retrieve Self Assessment tax calculation income tax NICs calculated response:
-  * **calculation.marriageAllowanceTransferredIn**
-* The following optional fields have been added to Retrieve Self Assessment tax calculation income tax NICs calculated response:
-  * **detail.marriageAllowanceTransferredIn.amount**
-  * **detail.marriageAllowanceTransferredIn.rate**
-
-The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
 
 #### self-assessment-accounts-api
 :wrench: **Id Field Updated Added** `v2.0` `Deployed to Sandbox`
@@ -33,6 +20,32 @@ The documentation for these changes can be found on the [developer hub](https://
   * **unmatchedCustomerSubmissions.inYearAdjustment.id
 
 The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-accounts-api/1.0)
+
+</summary>
+
+</details>
+
+***
+
+
+<details closed>
+<summary>
+<b> 16 August 2021</b>
+
+- individual-calculations-api
+
+
+</summary>
+
+#### individual-calculations-api
+:wrench: **New Object and Fields Added** `v2.0` `Deployed to Sandbox`
+* The following optional object has been added to Retrieve Self Assessment tax calculation income tax NICs calculated response:
+  * **calculation.marriageAllowanceTransferredIn**
+* The following optional fields have been added to Retrieve Self Assessment tax calculation income tax NICs calculated response:
+  * **detail.marriageAllowanceTransferredIn.amount**
+  * **detail.marriageAllowanceTransferredIn.rate**
+
+The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
 
 </details>
 
