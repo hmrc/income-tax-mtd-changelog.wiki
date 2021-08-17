@@ -5,6 +5,7 @@
 <b> 16 August 2021</b>
 
 - individual-calculations-api
+- self-assessment-accounts-api
 
 </summary>
 
@@ -17,6 +18,21 @@
   * **detail.marriageAllowanceTransferredIn.rate**
 
 The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+
+### self-assessment-accounts-api
+🔧  ** Id Field Updated** Added** `v2.0` `Deployed to Sandbox`
+* The following mandatory fields have been updated to optional in the Retrieve Coding Out underpayments and debt amounts response:
+  * **taxCodeComponents.selfAssessmentUnderpayment[].id
+  * **taxCodeComponents.payeUnderpayment[].id
+  * **taxCodeComponents.debt[].id
+  * **taxCodeComponents.inYearAdjustment.id
+
+  * **unmatchedCustomerSubmissions.selfAssessmentUnderpayment[].id
+  * **unmatchedCustomerSubmissions.payeUnderpayment[].id
+  * **unmatchedCustomerSubmissions.debt[].id
+  * **unmatchedCustomerSubmissions.inYearAdjustment.id
+
+The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-accounts-api/1.0)
 
 </details>
 
@@ -200,7 +216,7 @@ The documentation for these changes can be found on the [developer hub](https://
 
 #### individuals-income-received-api
 🎉 **New Endpoints Added** `Non-PAYE` `v1.0` `Now Available in Sandbox`
-* The following endpoints habve been added and are now available to use in Sandbox:
+* The following endpoints have been added and are now available to use in Sandbox:
   * **Delete non-PAYE employment income [test-only]**
   * **Create and Amend non-PAYE employment income [test-only]**  
 The documentation for these new resources can be found on the [developer hub](https://developer.staging.tax.service.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
