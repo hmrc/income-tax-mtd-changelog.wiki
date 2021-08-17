@@ -9,15 +9,15 @@
 #### self-assessment-accounts-api
 :wrench: **Id Field Updated Added** `v2.0` `Deployed to Sandbox`
 * The following mandatory fields have been updated to optional in the Retrieve Coding Out underpayments and debt amounts response:
-  * **taxCodeComponents.selfAssessmentUnderpayment[].id
-  * **taxCodeComponents.payeUnderpayment[].id
-  * **taxCodeComponents.debt[].id
-  * **taxCodeComponents.inYearAdjustment.id
+taxCodeComponents.selfAssessmentUnderpayment[].id
+taxCodeComponents.payeUnderpayment[].id
+taxCodeComponents.debt[].id
+taxCodeComponents.inYearAdjustment.id
 
-  * **unmatchedCustomerSubmissions.selfAssessmentUnderpayment[].id
-  * **unmatchedCustomerSubmissions.payeUnderpayment[].id
-  * **unmatchedCustomerSubmissions.debt[].id
-  * **unmatchedCustomerSubmissions.inYearAdjustment.id
+unmatchedCustomerSubmissions.selfAssessmentUnderpayment[].id
+unmatchedCustomerSubmissions.payeUnderpayment[].id
+unmatchedCustomerSubmissions.debt[].id
+unmatchedCustomerSubmissions.inYearAdjustment.id
 
 The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-accounts-api/1.0)
 
