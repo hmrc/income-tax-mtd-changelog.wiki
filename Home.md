@@ -8,6 +8,11 @@
 
 #### self-assessment-accounts-api
 :wrench: **Id Field Updated Added** `v2.0` `Deployed to Sandbox`
+* The following mandatory fields have been updated to optional in the Retrieve Coding Out Underpayments And debt Amounts Response:
+  * **taxCodeComponents.selfAssessmentUnderpayment[].id**
+
+#### self-assessment-accounts-api
+:wrench: **Id Field Updated Added** `v2.0` `Deployed to Sandbox`
 * The following mandatory fields have been updated to optional in the Retrieve Coding Out underpayments and debt amounts response:
   * **taxCodeComponents.selfAssessmentUnderpayment[].id**
   * **taxCodeComponents.payeUnderpayment[].id**
