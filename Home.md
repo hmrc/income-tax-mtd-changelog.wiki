@@ -4,6 +4,28 @@
 
 <details closed>
 <summary>
+<b> 19 August 2021</b>
+
+- self-assessment-api-legacy
+
+</summary>
+
+#### self-assessment-api-legacy
+:wrench: **Cleaning up redundant code and routes**
+* The following changes has made to clean up SA-API-LEGACY:
+
+  * **Removed FOA (File-Only-Agents) authentication logic**
+  * **Removed unused endpoints/routes**
+  * **Removed redundant fearture switch logic**
+
+The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-api/2.0)
+
+</details>
+
+***
+
+<details closed>
+<summary>
 <b> 17 August 2021</b>
 
 - self-assessment-accounts-api
