@@ -6,20 +6,22 @@
 <summary>
 <b> 19 August 2021</b>
 
-- self-assessment-api-legacy
+- self-assessment-api
 
 </summary>
 
-#### self-assessment-api-legacy
+#### self-assessment-api
 :wrench: **Cleaning up redundant code and routes**
 * The following changes has made to clean up SA-API-LEGACY:
 
   * **Removed FOA (File-Only-Agents) authentication logic**
   * **Removed unused endpoints/routes**
-  * **Removed redundant fearture switch logic**
+  * **Removed redundant feature switch logic**
 
-The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-api/2.0)
+:wrench: **Fix to Sandbox**
+* `List all self-employment update periods` endpoint now returns only those periods for the specified `selfEmploymentId`
 
+The documentation for this service can be found on the [developer hub](https://developer.qa.tax.service.gov.uk/api-documentation/docs/api/service/self-assessment-api/2.0)
 </details>
 
 ***
