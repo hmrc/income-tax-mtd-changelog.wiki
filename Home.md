@@ -6,6 +6,34 @@
 <summary>
 <b> 19 August 2021</b>
 
+- self-assessment-accounts-api
+
+</summary>
+
+#### self-assessment-accounts-api
+:wrench: **submittedOn Field Format Updated**
+
+*The following fields have had a format update in the Retrieve Coding Out endpoint:
+
+  * **taxCodeComponents.selfAssessmentUnderpayment[].submittedOn**
+  * **taxCodeComponents.payeUnderpayment[].submittedOn**
+  * **taxCodeComponents.debt[].submittedOn**
+  * **taxCodeComponents.inYearAdjustment.submittedOn**
+  * **unmatchedCustomerSubmissions.selfAssessmentUnderpayment[].submittedOn**
+  * **unmatchedCustomerSubmissions.payeUnderpayment[].submittedOn**
+  * **unmatchedCustomerSubmissions.debt[].submittedOn**
+  * **unmatchedCustomerSubmissions.inYearAdjustment.submittedOn**
+
+The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-accounts-api/1.0)
+
+</details>
+
+***
+
+<details closed>
+<summary>
+<b> 19 August 2021</b>
+
 - self-assessment-api
 
 </summary>
