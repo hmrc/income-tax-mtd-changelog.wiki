@@ -1,6 +1,39 @@
 # Income Tax (Making Tax Digital) Changelog
 
 ***
+<details closed>
+<summary>
+<b>28 August 2021</b>
+
+individuals-income-received-api
+</summary>
+:wrench: A number of changes have been made to the following endpoints `v1.0` `Deployed to Sandbox`
+
+**Retrieve an Employment and its Financial Details**
+* The returned **employment.pay.taxablePayToDate** is now optional
+* The returned **employment.pay.totalTaxToDate** is now optional
+
+**Amend a Custom Employment**
+* New error **RULE_UPDATE_FORBIDDEN** added
+* New Gov-Test-Scenario value **HMRC_HELD** added
+
+**Create and amend Employment Financial Details**
+* **RULE_INCORRECT_OR_EMPTY_BODY_SUBMITTED** error returned if 
+  * **employment.deductions.studentLoans** is included but empty
+  * **employment.benefitsInKind** is included but empty
+
+**Retrieve an Employment**
+* The returned **startDate** is now optional
+
+**All endpoints where used**
+* Regex for employmentId loosened
+* Regex for payrollId loosened
+
+The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
+
+</details>
+
+***
 
 <details closed>
 <summary>
