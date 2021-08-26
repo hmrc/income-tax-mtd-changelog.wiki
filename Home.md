@@ -7,6 +7,7 @@
 
 individuals-income-received-api
 </summary>
+
 :wrench: A number of changes have been made to the following endpoints `v1.0` `Deployed to Sandbox`
 
 **Retrieve an Employment and its Financial Details**
