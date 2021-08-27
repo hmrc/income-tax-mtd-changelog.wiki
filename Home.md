@@ -21,6 +21,7 @@ individuals-income-received-api
 **Create and amend Employment Financial Details**
 * **RULE_INCORRECT_OR_EMPTY_BODY_SUBMITTED** error returned if 
   * **employment.deductions.studentLoans** is included but empty
+  * **employment.deductions** is included but empty
   * **employment.benefitsInKind** is included but empty
 
 **Retrieve an Employment**
