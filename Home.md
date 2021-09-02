@@ -3,6 +3,23 @@
 ***
 <details closed>
 <summary>
+<b>2 September 2021</b>
+
+individuals-charges-api
+</summary>
+
+:wrench: Release 6 Pensions alignments to IF specifications
+
+**Create and Amend pension charges**
+* Changed the **MATCHING_RESOURCE_NOT_FOUND** to **FORMAT_NINO** error
+
+The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-charges-api/1.0)
+
+</details>
+
+***
+<details closed>
+<summary>
 <b>28 August 2021</b>
 
 individuals-income-received-api
