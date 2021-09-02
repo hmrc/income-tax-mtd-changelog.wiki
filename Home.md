@@ -5,8 +5,11 @@
 <summary>
 <b>2 September 2021</b>
 
-individuals-charges-api
+- individuals-charges-api
+- individual-calculations-api
 </summary>
+
+#### individuals-charges-api
 
 :wrench: Release 6 Pensions alignments to IF specifications
 
@@ -15,6 +18,16 @@ individuals-charges-api
 
 The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-charges-api/1.0)
 
+
+#### individual-calculations-api
+
+:wrench: A number of changes have been made to the following endpoints `v2.0` `Deployed to Sandbox & Production`
+
+**Retrieve Self Assessment Tax Calculation Taxable Income**
+* The returned **detail.savingsAndGains.totalOfAllGains** is now optional
+
+The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+
 </details>
 
 ***
@@ -22,7 +35,7 @@ The documentation for these changes can be found on the [developer hub](https://
 <summary>
 <b>28 August 2021</b>
 
-individuals-income-received-api
+- individuals-income-received-api
 </summary>
 
 :wrench: A number of changes have been made to the following endpoints `v1.0` `Deployed to Sandbox`
