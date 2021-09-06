@@ -20,7 +20,8 @@ The documentation for these changes can be found on the [developer hub](https://
 
 </details>
 
-
+***
+<details closed>
 
 <summary>
 <b>2 September 2021</b>
