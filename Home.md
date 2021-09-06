@@ -2,6 +2,26 @@
 
 ***
 <details closed>
+
+<summary>
+<b>6 September 2021</b>
+
+- individual-calculations-api
+</summary>
+
+#### individual-calculations-api
+
+:wrench: A number of changes have been made to the following endpoints `v2.0` `Deployed to Sandbox & Production`
+
+**Declare Crystallisation**
+* INVALID_INCOME_SOURCES, INCOME_SUBMISSIONS_NOT_EXIST, and BUSINESS_VALIDATION error codes added
+
+The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+
+</details>
+
+
+
 <summary>
 <b>2 September 2021</b>
 
