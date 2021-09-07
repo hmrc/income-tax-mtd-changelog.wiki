@@ -4,6 +4,23 @@
 <details closed>
 
 <summary>
+<b>7 September 2021</b>
+
+- individuals-income-received-api
+</summary>
+
+#### individuals-income-received-api
+
+:wrench: The field `singlePropertyDisposals.acquisitionDate` is now optional for the endpoints:<br>
+- Create and Amend 'Report and Pay Capital Gains Tax on residential property' Overrides (PPD)
+- Retrieve All CGT Residential Property Disposals and Overrides (PPD and Non-PPD)
+
+</details>
+
+***
+<details closed>
+
+<summary>
 <b>6 September 2021</b>
 
 - individual-calculations-api
