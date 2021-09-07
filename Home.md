@@ -7,6 +7,7 @@
 <b>7 September 2021</b>
 
 - individuals-income-received-api
+- individuals-state-benefits-api
 </summary>
 
 #### individuals-income-received-api
@@ -14,6 +15,18 @@
 :wrench: The field `singlePropertyDisposals.acquisitionDate` is now optional for the endpoints:<br>
 - Create and Amend 'Report and Pay Capital Gains Tax on residential property' Overrides (PPD)
 - Retrieve All CGT Residential Property Disposals and Overrides (PPD and Non-PPD)
+
+#### individuals-state-benefits-api
+
+A number of changes have been made to the following endpoints `v1.0` `Deployed to Sandbox`
+
+:wrench: A number of changes have been made to the following endpoints `v1.0` `Deployed to Sandbox`
+
+**Create State Benefit**
+* New error **RULE_BENEFIT_TYPE_EXISTS** added
+* New Gov-Test-Scenario value **BENEFIT_TYPE_EXISTS** added
+
+The documentation for these changes can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-state-benefits-api/1.0)
 
 </details>
 
