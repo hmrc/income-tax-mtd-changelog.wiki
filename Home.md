@@ -18,7 +18,7 @@
 
 #### individuals-state-benefits-api
 
-:wrench: A number of changes have been made to the following endpoint `v1.0` `Deployed to Sandbox`
+:wrench: A couple of changes have been made to the following endpoint `v1.0` `Deployed to Sandbox`
 
 **Create State Benefit**
 * New error **RULE_BENEFIT_TYPE_EXISTS** added
