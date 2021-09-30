@@ -4,6 +4,22 @@
 <details closed>
 
 <summary>
+<b>29 September 2021</b>
+
+- individuals-income-received-api
+</summary>
+
+#### individuals-income-received-api
+
+:wrench: Internal auditing change for `v1.0` `Deployed to Sandbox`
+
+</details>
+
+
+***
+<details closed>
+
+<summary>
 <b>14 September 2021</b>
 
 - individuals-income-received-api
