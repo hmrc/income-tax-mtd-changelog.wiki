@@ -4,6 +4,34 @@
 <details closed>
 
 <summary>
+<b>04 October 2021</b>
+
+- individuals-income-received-api
+- individuals-state-benefits-api
+- individuals-charges-api
+</summary>
+
+#### individuals-income-received-api
+
+📦 Update to integration tests
+
+#### individuals-state-benefits-api
+
+📦 Update to integration tests
+
+#### individuals-charges-api
+
+📦 Update to integration tests
+
+
+
+</details>
+
+
+***
+<details closed>
+
+<summary>
 <b>29 September 2021</b>
 
 - individuals-income-received-api
