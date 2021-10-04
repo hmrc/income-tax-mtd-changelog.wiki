@@ -1,6 +1,7 @@
 # Income Tax (Making Tax Digital) Changelog
 
 ***
+
 <details closed>
 
 <summary>
@@ -9,6 +10,7 @@
 - individuals-income-received-api
 - individuals-state-benefits-api
 - individuals-charges-api
+- self-assessment-api
 </summary>
 
 #### individuals-income-received-api
@@ -23,10 +25,14 @@
 
 📦 Update to integration tests
 
+#### self-assessment-api
+:wrench: **Fix to Sandbox**
+* `Amend a self-employment periodic update` endpoint now returns 404 (and not 500) when called for an unknown `selfEmploymentId`
+* `Get a self-employment periodic update` endpoint now returns 404 (and not 500) when called for an unknown `selfEmploymentId`
 
+The documentation for this service can be found on the [developer hub](https://developer.qa.tax.service.gov.uk/api-documentation/docs/api/service/self-assessment-api/2.0)
 
 </details>
-
 
 ***
 <details closed>
