@@ -10,7 +10,7 @@
 
 #### individual-calculations-api
 
-📦 Retrieve Self Assessment Tax Calculation Metadata now returns a taxYear of 2018-19 within the response body.
+📦 Retrieve Self Assessment Tax Calculation Metadata now returns a `taxYear` of `2018-19` within the response body.
 
 </details>
 
