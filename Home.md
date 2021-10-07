@@ -1,5 +1,19 @@
 # Income Tax (Making Tax Digital) Changelog
 
+<details closed>
+
+<summary>
+<b>05 October 2021</b>
+
+- individual-calculations-api
+</summary>
+
+#### individual-calculations-api
+
+📦 Retrieve Self Assessment Tax Calculation Metadata now returns a taxYear of 2018-19 within the response body.
+
+</details>
+
 ***
 
 <details closed>
