@@ -10,6 +10,7 @@
 - individual-losses-api
 - obligations-api
 - self-assessment-bsas-api
+- individuals-reliefs-api
 
 </summary>
 
