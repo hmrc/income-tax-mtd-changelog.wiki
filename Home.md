@@ -1,5 +1,55 @@
 # Income Tax (Making Tax Digital) Changelog
 
+
+<details closed>
+
+<summary>
+<b>07 October 2021</b>
+
+- business-details-api
+- individual-losses-api
+- obligations-api
+- self-assessment-bsas-api
+
+</summary>
+
+#### business-details-api
+
+📦 `businessId` within response body canned data updated to include more consistent data and match against the `typeOfBusiness` in the following endpoints:
+
+- List All Businesses
+- Retrieve business details
+
+#### individual-losses-api
+
+📦 `businessId` within response body canned data updated to include more consistent data and match against the `typeOfBusiness` in the following endpoints:
+
+- Retrieve a Brought Forward Loss
+- Retrieve a Loss Claim
+
+#### obligations-api
+
+📦 `businessId` within response body canned data updated to include more consistent data and match against the `typeOfBusiness` in the following endpoints:
+
+- Retrieve Income Tax Income and Expenditure Obligations
+- Retrieve Income Tax End of Period Statement Obligations
+
+#### self-assessment-bsas-api
+
+📦 `businessId` within response body canned data updated to include more consistent data and match against the `typeOfBusiness` in the following endpoints:
+
+- List Business Source Adjustable Summaries
+- Retrieve a Self-Employment Business Source Adjustable Summary
+- Retrieve a Self-Employment Business' Summary Adjustments
+- Retrieve a UK Property Business Source Adjustable Summary
+- Retrieve a UK Property Business' Summary Adjustments
+- Retrieve a Foreign Property Business Source Adjustable Summary
+- Retrieve a Foreign Property Business' Summary Adjustments
+
+</details>
+
+***
+
 <details closed>
 
 <summary>
