@@ -47,6 +47,12 @@
 - Retrieve a Foreign Property Business Source Adjustable Summary
 - Retrieve a Foreign Property Business' Summary Adjustments
 
+#### individuals-reliefs-api
+
+📦 Remapped RULE_SUBMISSION_FAILED and added INVALID_CORRELATIONID error in the following endpoints:
+
+- Amend Other Reliefs
+
 </details>
 
 ***
