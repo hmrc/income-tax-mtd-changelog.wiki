@@ -49,7 +49,7 @@
 
 #### individuals-reliefs-api
 
-📦 Remapped RULE_SUBMISSION_FAILED and added INVALID_CORRELATIONID error in the following endpoints:
+📦 Remapped RULE_SUBMISSION_FAILED error and added INVALID_CORRELATIONID error in the following endpoints:
 
 - Amend Other Reliefs
 
