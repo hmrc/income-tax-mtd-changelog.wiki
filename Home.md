@@ -1,5 +1,18 @@
 # Income Tax (Making Tax Digital) Changelog
 
+<details closed>
+
+<summary>
+<b>12 October 2021</b>
+
+- mtd-itsa-vendors-roadmap
+</summary>
+
+#### mtd-itsa-vendors-roadmap
+
+:wrench: Updated `ITSA Future Deliverables - Date due: End of April 2022` section of roadmap.
+
+</details>
 
 <details closed>
 
