@@ -1,5 +1,21 @@
 # Income Tax (Making Tax Digital) Changelog
 
+<details closed>
+
+<summary>
+<b>18 October 2021</b>
+
+- individuals-income-received-api
+</summary>
+
+#### individuals-income-received-api
+
+:wrench: `Amend a Custom Employment` and `Add a Custom Employment` updated
+
+- new boolean `occupationalPension` added to request body
+- update to `employerName` regex
+
+</details>
 
 <details closed>
 
