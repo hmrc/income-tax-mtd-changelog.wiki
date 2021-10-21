@@ -3,6 +3,20 @@
 <details closed>
 
 <summary>
+<b>21 October 2021</b>
+
+- individuals-income-received-api
+</summary>
+
+#### Create and Amend 'Report and Pay Capital Gains Tax on Property' Overrides
+
+:wrench: Added 2 additional validation errors on the request body.
+
+</details>
+
+<details closed>
+
+<summary>
 <b>12 October 2021</b>
 
 - mtd-itsa-vendors-roadmap
