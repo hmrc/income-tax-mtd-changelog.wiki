@@ -1,6 +1,27 @@
 # Income Tax (Making Tax Digital) Changelog
 
 <details closed>
+<summary>
+<b>22 October 2021</b>
+
+- individual-calculations
+
+</summary>
+
+#### individual-calculations
+:wrench: **IF Migration for endpoints Added** `Retrieve Self Assessment Tax Calculation` `v2.0` `Deployed to Sandbox`
+* The following endpoints have been migrated to IF:
+  * **Retrieve Self Assessment Tax Calculation Metadata**
+  * **Retrieve Self Assessment Tax Calculation Income Tax and NICs Calculated**  
+  * **Retrieve Self Assessment Tax Calculation Taxable Income** 
+  * **Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs** 
+  * **Retrieve Self Assessment Tax Calculation End Of Year Estimate** 
+  * **Retrieve Self Assessment Tax Calculation Messages**
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+
+</details>
+
+<details closed>
 
 <summary>
 <b>21 October 2021</b>
