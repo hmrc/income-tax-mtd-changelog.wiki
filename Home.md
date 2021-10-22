@@ -17,6 +17,7 @@
   * **Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs** 
   * **Retrieve Self Assessment Tax Calculation End Of Year Estimate** 
   * **Retrieve Self Assessment Tax Calculation Messages**
+
 The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
 
 </details>
