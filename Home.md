@@ -9,7 +9,7 @@
 </summary>
 
 #### individual-calculations
-:wrench: **IF Migration for endpoints Added** `Retrieve Self Assessment Tax Calculation` `v2.0` `Deployed to Sandbox`
+:wrench: **IF Migration for endpoints** `Retrieve Self Assessment Tax Calculation` `v2.0` `Deployed to Sandbox`
 * The following endpoints have been migrated to IF:
   * **Retrieve Self Assessment Tax Calculation Metadata**
   * **Retrieve Self Assessment Tax Calculation Income Tax and NICs Calculated**  
