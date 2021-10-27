@@ -9,7 +9,7 @@
 </summary>
 
 #### property-business-api
-📦  New field `structureAndBuildingAllowance` added to code and documentation
+📦  New field `structureAndBuildingAllowance` added to `Retrieve Foreign Property Annual Submission` response body and `Create or Amend a Foreign Property Annual Summary` request body
 
 </details>
 
