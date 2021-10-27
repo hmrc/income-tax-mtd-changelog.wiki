@@ -4,6 +4,19 @@
 <summary>
 <b>22 October 2021</b>
 
+- vat-api
+
+</summary>
+
+#### vat-api
+📦  Change to logging levels
+
+</details>
+
+<details closed>
+<summary>
+<b>22 October 2021</b>
+
 - individual-calculations
 
 </summary>
