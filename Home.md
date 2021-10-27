@@ -2,6 +2,19 @@
 
 <details closed>
 <summary>
+<b>27 October 2021</b>
+
+- property-business-api
+
+</summary>
+
+#### property-business-api
+📦  New field `structureAndBuildingAllowance` added to code and documentation
+
+</details>
+
+<details closed>
+<summary>
 <b>22 October 2021</b>
 
 - vat-api
