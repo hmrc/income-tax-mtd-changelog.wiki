@@ -2,6 +2,19 @@
 
 <details closed>
 <summary>
+<b>28 October 2021</b>
+
+- individuals-income-received-api
+
+</summary>
+
+#### individuals-income-received-api
+📦  404 error removed from `Create and Amend Foreign Income` Documentation
+
+</details>
+
+<details closed>
+<summary>
 <b>27 October 2021</b>
 
 - property-business-api
@@ -58,7 +71,7 @@ The documentation for these new resources can be found on the [developer hub](ht
 
 #### Create and Amend 'Report and Pay Capital Gains Tax on Property' Overrides
 
-:wrench: Added 2 additional validation errors on the request body.
+:wrench: Added 2 additional validation errors to the request body.
 
 </details>
 
