@@ -9,7 +9,7 @@
 </summary>
 
 #### individuals-income-received-api
-📦  404 error removed from `Create and Amend Foreign Income` Documentation
+:wrench: 404 error removed from `Create and Amend Foreign Income` Documentation
 
 </details>
 
