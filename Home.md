@@ -2,6 +2,22 @@
 
 <details closed>
 <summary>
+<b>2 November 2021</b>
+
+- property-business-api
+
+</summary>
+
+#### property-business-api `v2`
+
+🔧 Retrieve a UK property business annual submission code added, not yet available to hit in Sandbox
+
+📖 Retrieve a UK property business annual submission documentation added to [Developer Hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0#Retrieve%20a%20UK%20property%20business%20annual%20submission%20[test%20only])
+
+</details>
+
+<details closed>
+<summary>
 <b>28 October 2021</b>
 
 - individuals-income-received-api
