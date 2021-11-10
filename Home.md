@@ -1,6 +1,21 @@
 # Income Tax (Making Tax Digital) Changelog
 
 <details closed>
+
+ <summary>
+ <b>10 November 2021</b>
+
+ - individuals-income-received-api
+ </summary>
+
+ #### individuals-income-received-api
+:wrench: Enhanced validation for `Create and Amend 'Report and Pay Capital Gains Tax on Property' Overrides (PPD)` `v1.0` `Deployed to Sandbox`:
+
+ - `RULE_DUPLICATED_PPD_SUBMISSION_ID` now includes details of duplicated `ppdSubmissionId`s along with their paths. 
+
+</details>
+
+<details closed>
 <summary>
 <b>2 November 2021</b>
 
