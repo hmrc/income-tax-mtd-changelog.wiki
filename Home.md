@@ -6,12 +6,25 @@
  <b>10 November 2021</b>
 
  - individuals-income-received-api
+ - property-business-api
  </summary>
 
  #### individuals-income-received-api
 :wrench: Enhanced validation for `Create and Amend 'Report and Pay Capital Gains Tax on Property' Overrides (PPD)` `v1.0` `Deployed to Sandbox`:
 
  - `RULE_DUPLICATED_PPD_SUBMISSION_ID` now includes details of duplicated `ppdSubmissionId`s along with their paths. 
+
+#### property-business-api
+🎉 **New API Version - `v2.0` `Now Available in Sandbox`**
+
+:confetti_ball: **Endpoints available in Sandbox for testing:** `v2.0` `Documentation + Testable in Sandbox`
+  * **Retrieve a UK property Business Annual Submission [test only]**
+  * **Delete a Property Annual Submission [test only]**  
+
+:book: **Endpoints with only documentation available in Sandbox** `v2.0` `Documentation only`
+  * **Create a UK Property Income & Expenses Period Summary [test only]**
+
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
 
 </details>
 
