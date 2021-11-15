@@ -8,7 +8,7 @@
  </summary>
 
  #### property-business-api
-:wrench: Release 6 alignments, making fields optional (foreignFhlEea.income, foreignFhlEea.income.rentAmount, foreignProperty[].income, foreignProperty[].income.rentIncome, and foreignProperty[].income.rentIncome.rentAmount) for Create, Amend and Retrieve 
+:wrench: Release 6 alignments, making fields optional (foreignFhlEea.income, foreignFhlEea.income.rentAmount, foreignProperty[].income, foreignProperty[].income.rentIncome, and foreignProperty[].income.rentIncome.rentAmount) for 'Create a Foreign Property Income & Expenditure Period Summary', 'Amend a Foreign Property Income & Expenditure Period Summary' and 'Retrieve a Foreign Property Income & Expenditure Period Summary'
 
 </details>
 
