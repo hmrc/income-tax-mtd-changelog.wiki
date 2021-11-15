@@ -10,7 +10,7 @@
  - individual-calculations-api
  </summary>
 
-🎉 **Release 6 `Now Live`** The following APIs were affected:
+🎉 **Release 6 `Now Live`**
 
  #### individuals-income-received-api
  -  New Endpoints for `Capital Gains Tax`
