@@ -1,5 +1,6 @@
 # Income Tax (Making Tax Digital) Changelog
 
+<details closed>
 <summary>
  <b>15 November 2021</b>
 
