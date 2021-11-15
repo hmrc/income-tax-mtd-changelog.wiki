@@ -8,6 +8,8 @@
  - individuals-income-received-api
  - individuals-disclosures-api
  - individual-calculations-api
+ - individuals-state-benefits-api
+ - individuals-charges-api
  </summary>
 
 🎉 **Release 6 `Now Live`**
@@ -16,6 +18,7 @@
  -  New Endpoints for `Capital Gains Tax`
  -  New Endpoints for `Foreign Income`
  -  New Endpoints for `Non-PAYE Income`
+ - :wrench: Non-user impact technical alignments implemented
 
 #### individuals-disclosures-api
  -  New Endpoints for `Marriage Allowance`
@@ -24,6 +27,13 @@
  - New Fields `totalTaxDeductedBeforeCodingOut` & `saUnderpaymentsCodedOut` added to Retrieve self assessment tax calculation end of year estimate
  - New Field `tipsIncome` added to Retrieve Self Assessment Tax Calculation Taxable Income
  - New Field `topSlicingReliefs.amount` added to Retrieve self assessment tax calculation allowances, deductions and reliefs
+ - :wrench: Non-user impact technical alignments implemented
+
+#### individuals-state-benefits-api
+ - :wrench: Non-user impact technical alignments implemented
+
+#### individuals-charges-api
+ - :wrench: Non-user impact technical alignments implemented
 
 </details>
 
