@@ -5,10 +5,16 @@
  <b>15 November 2021</b>
 
  - property-business-api
+ - individual-calculations-api
+
  </summary>
 
  #### property-business-api
 :wrench: Release 6 alignments, making fields optional (foreignFhlEea.income, foreignFhlEea.income.rentAmount, foreignProperty[].income, foreignProperty[].income.rentIncome, and foreignProperty[].income.rentIncome.rentAmount) for 'Create a Foreign Property Income & Expenditure Period Summary', 'Amend a Foreign Property Income & Expenditure Period Summary' and 'Retrieve a Foreign Property Income & Expenditure Period Summary'
+
+ #### individual-calculations-api
+📖 V2 Endpoint Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs documentation updated to include reliefs, UkProperty, foreignProperty, allOtherIncomeReceivedWhilstAbroad, foreignTaxCreditRelief, pensionContributionReliefs and reliefsClaimed objects and all fields within the objects including name and descriptions.
+
 
 </details>
 
