@@ -1,24 +1,47 @@
 # Income Tax (Making Tax Digital) Changelog
 
 <details closed>
-<summary>
+
+ <summary>
  <b>15 November 2021</b>
 
- - property-business-api
+ - individuals-income-received-api
+ - individuals-disclosures-api
  - individual-calculations-api
-
+ - individual-calculations
+ - individuals-state-benefits-api
+ - individuals-charges-api
  </summary>
 
- #### property-business-api
-:wrench: Release 6 alignments, making fields optional (foreignFhlEea.income, foreignFhlEea.income.rentAmount, foreignProperty[].income, foreignProperty[].income.rentIncome, and foreignProperty[].income.rentIncome.rentAmount) for 'Create a Foreign Property Income & Expenditure Period Summary', 'Amend a Foreign Property Income & Expenditure Period Summary' and 'Retrieve a Foreign Property Income & Expenditure Period Summary'
+ #### individuals-income-received-api
+🎉 **Release 6 `Now Live`**
+ -  New Endpoints for `Capital Gains Tax`
+ -  New Endpoints for `Foreign Income`
+ -  New Endpoints for `Non-PAYE Income`
 
- #### individual-calculations-api
-📖 V2 Endpoint Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs documentation updated to include reliefs, UkProperty, foreignProperty, allOtherIncomeReceivedWhilstAbroad, foreignTaxCreditRelief, pensionContributionReliefs and reliefsClaimed objects and all fields within the objects including name and descriptions.
+#### individuals-disclosures-api
+🎉 **Release 6 - `Now Live`**
+ -  New Endpoints for `Marriage Allowance`
 
+#### individual-calculations-api
+🎉 **Release 6 - `Now Live`**
+ - New Fields `totalTaxDeductedBeforeCodingOut` & `saUnderpaymentsCodedOut` added to Retrieve self assessment tax calculation end of year estimate
+ - New Field `tipsIncome` added to Retrieve Self Assessment Tax Calculation Taxable Income
+ - New Field `topSlicingReliefs.amount` added to Retrieve self assessment tax calculation allowances, deductions and reliefs
+
+#### individual-calculations
+🎉 **Release 6 - `Now Live`**
+
+#### individuals-state-benefits-api
+🎉 **Release 6 - `Now Live`**
+
+#### individuals-charges-api
+🎉 **Release 6 - `Now Live`**
 
 </details>
 
 <details closed>
+
  <summary>
  <b>10 November 2021</b>
 
