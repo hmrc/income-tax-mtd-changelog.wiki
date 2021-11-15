@@ -1,7 +1,17 @@
 # Income Tax (Making Tax Digital) Changelog
 
-<details closed>
+<summary>
+ <b>15 November 2021</b>
 
+ - property-business-api
+ </summary>
+
+ #### property-business-api
+:wrench: Release 6 alignments, making fields optional (foreignFhlEea.income, foreignFhlEea.income.rentAmount, foreignProperty[].income, foreignProperty[].income.rentIncome, and foreignProperty[].income.rentIncome.rentAmount) for Create, Amend and Retrieve 
+
+</details>
+
+<details closed>
  <summary>
  <b>10 November 2021</b>
 
