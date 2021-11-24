@@ -1,4 +1,15 @@
 # Income Tax (Making Tax Digital) Changelog
+<details closed>
+
+ <summary>
+ <b>24 November 2021</b>
+ - property-business-api
+ </summary>
+
+:confetti_ball: **Endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+  - **Amend a UK property Business Annual Submission [test only]**
+
+</details>
 
 <details closed>
 
