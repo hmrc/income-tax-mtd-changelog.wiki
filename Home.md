@@ -10,6 +10,9 @@
 :confetti_ball: **Endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
   - **Amend a UK property Business Annual Submission [test only]**
 
+:confetti_ball: **Endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+  - **Retrieve a UK Property Income & Expenditure Period Summary [test only]**
+
 </details>
 
 <details closed>
