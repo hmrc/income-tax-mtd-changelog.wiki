@@ -13,6 +13,10 @@
 :confetti_ball: **Endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
   - **Retrieve a UK Property Income & Expenditure Period Summary [test only]**
 
+:book: Updated endpoint and field descriptions for Create UK Property Income & Expenses Period Summary
+
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
+
 </details>
 
 <details closed>
