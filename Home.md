@@ -8,6 +8,7 @@
  </summary>
 
 :confetti_ball: **Endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+  - **Create a UK Property Income & Expenses Period Summary [test only]**
   - **Amend a UK Property Income & Expenses Period Summary [test only]**
 
 The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
@@ -23,12 +24,12 @@ The documentation for these new resources can be found on the [developer hub](ht
  </summary>
 
 :confetti_ball: **Endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
-  - **Amend a UK property Business Annual Submission [test only]**
+  - **Create and Amend a UK Property Business Annual Submission [test only]**
 
 :confetti_ball: **Endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
-  - **Retrieve a UK Property Income & Expenditure Period Summary [test only]**
+  - **Retrieve a UK Property Income & Expenses Period Summary [test only]**
 
-:book: Updated endpoint and field descriptions for Create UK Property Income & Expenses Period Summary
+:book: Updated endpoint and field descriptions for Create a UK Property Income & Expenses Period Summary
 
 The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
 
