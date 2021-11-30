@@ -31,8 +31,8 @@
 
 **⛔️ Retirement of API versions** `API version retirement` `v1.0` `No Longer Available in Sandbox and Production`
 * The following API versions have been retired and are no longer available in Sandbox and Production:
-#### individual-losses-api
-* **Individual Losses API V1.0**
+
+* **Individual Losses API V1.0 (individual-losses-api)**
 
 #### individual-calculations-api
 * **Individual Calculations API V1.0**
