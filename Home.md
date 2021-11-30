@@ -7,7 +7,7 @@
  - property-business-api
  </summary>
 
-- Changed ‘foreignTaxPaidOrDeducted’,‘specialWithholdingTaxOrUkTaxPaid’ and ’residentialFinancialCost field descriptions for Create, Amend & Retrieve a Foreign Property Income & Expenses Period Summary
+- Changed ‘foreignTaxPaidOrDeducted’, ‘specialWithholdingTaxOrUkTaxPaid’ and ’residentialFinancialCost field descriptions for Create, Amend & Retrieve a Foreign Property Income & Expenses Period Summary
 
 </details>
 
