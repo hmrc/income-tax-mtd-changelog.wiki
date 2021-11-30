@@ -9,6 +9,10 @@
 
 - Changed ‘foreignTaxPaidOrDeducted’, ‘specialWithholdingTaxOrUkTaxPaid’ and ’residentialFinancialCost' field descriptions for Create, Amend & Retrieve a Foreign Property Income & Expenses Period Summary
 
+:book: **Endpoint with only documentation available in Sandbox** `v2.0` `Documentation only`
+
+- **Create a Foreign Property Income & Expenditure Period Summary [test only]**
+
 </details>
 
 <details closed>
