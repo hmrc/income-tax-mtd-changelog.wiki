@@ -13,6 +13,7 @@
 
 #### property-business-api
 - Changed ‘foreignTaxPaidOrDeducted’, ‘specialWithholdingTaxOrUkTaxPaid’ and ’residentialFinancialCost' field descriptions for Create, Amend & Retrieve a Foreign Property Income & Expenses Period Summary
+- Changed ‘residentialFinancialCost’ field description for Create & Retrieve a UK Property Income & Expenses Period Summary
 
 :book: **Endpoint with only documentation available in Sandbox** `v2.0` `Documentation only`
 
