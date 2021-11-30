@@ -2,6 +2,18 @@
 <details closed>
 
  <summary>
+ <b>30 November 2021</b>
+
+ - property-business-api
+ </summary>
+
+- Changed ‘foreignTaxPaidOrDeducted’,‘specialWithholdingTaxOrUkTaxPaid’ and ’residentialFinancialCost field descriptions for Create, Amend & Retrieve a Foreign Property Income & Expenses Period Summary
+
+</details>
+
+<details closed>
+
+ <summary>
  <b>25 November 2021</b>
 
  - property-business-api
