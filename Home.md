@@ -29,6 +29,7 @@
   * **Crystallisation** - replaced by the Crystallisation endpoint in the [individual-calculations-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
 * The above endpoints now return 410 Gone.
 
+#### individual-losses-api, individual-calculations-api and self-assessment-bsas-api
 **⛔️ Retirement of API versions** `API version retirement` `v1.0` `No Longer Available in Sandbox and Production`
 * The following API versions have been retired and are no longer available in Sandbox and Production:
 
