@@ -5,13 +5,40 @@
  <b>30 November 2021</b>
 
  - property-business-api
+ - self-assessment-api
+ - individual-losses-api
+ - individual-calculations-api
+ - self-assessment-bsas-api
  </summary>
 
+#### property-business-api
 - Changed ‘foreignTaxPaidOrDeducted’, ‘specialWithholdingTaxOrUkTaxPaid’ and ’residentialFinancialCost' field descriptions for Create, Amend & Retrieve a Foreign Property Income & Expenses Period Summary
 
 :book: **Endpoint with only documentation available in Sandbox** `v2.0` `Documentation only`
 
 - **Create a Foreign Property Income & Expenditure Period Summary [test only]**
+
+#### self-assessment-api
+**⛔️ Deprecation of six endpoints** `Endpoint Deprecation` `v2.0` `No Longer Available in Sandbox and Production`
+* The following endpoints have been deprecated and are no longer available in Sandbox and Production:
+  * **Submit Self-Employment End-of-Period Statement** - replaced by the Submit End of Period Statement for a Business endpoint in the [individuals-business-eops-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-business-eops-api/1.0)
+  * **Submit UK Property End-of-Period Statement** - replaced by the Submit End of Period Statement for a Business endpoint in the [individuals-business-eops-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-business-eops-api/1.0)
+  * **Retrieve all UK property business obligations** - replaced by the Retrieve Income Tax (Self Assessment) Income and Expenditure Obligations endpoint in the [obligations-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/obligations-api/1.0)
+  * **Retrieve End of Period Statement Obligations for a UK Property Business** - replaced by the Retrieve Income Tax (Self Assessment) End of Period Statement Obligations endpoint in the [obligations-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/obligations-api/1.0)
+  * **Intent to Crystallise** - replaced by the Intent to Crystallise endpoint in the [individual-calculations-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+  * **Crystallisation** - replaced by the Crystallisation endpoint in the [individual-calculations-api](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
+* The above endpoints now return 410 Gone.
+
+**⛔️ Retirement of API versions** `API version retirement` `v1.0` `No Longer Available in Sandbox and Production`
+The following API versions have been retired and are no longer available in Sandbox and Production:
+#### individual-losses-api
+* ** Individual Losses API V1.0**
+
+#### individual-calculations-api
+* ** Individual Calculations API V1.0**
+
+#### self-assessment-bsas-api
+* ** Business Income Source Summary API V1.0**
 
 </details>
 
