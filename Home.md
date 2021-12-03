@@ -71,6 +71,8 @@ The documentation for these new resources can be found on the [developer hub](ht
 :confetti_ball: **Endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
   - **Create a UK Property Income & Expenses Period Summary [test only]**
   - **Amend a UK Property Income & Expenses Period Summary [test only]**
+
+:book: **Endpoint with only documentation available in Sandbox** `v2.0` `Documentation only`
   - **Amend a Foreign Property Income & Expenses Period Summary [test only]**
 
 The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
