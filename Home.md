@@ -2,6 +2,21 @@
 <details closed>
 
  <summary>
+ <b>3 December 2021</b>
+
+ - property-business-api
+ </summary>
+
+:confetti_ball: **Endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+  - **Amend a Foreign Property Income & Expenses Period Summary [test only]**
+
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
+
+</details>
+
+<details closed>
+
+ <summary>
  <b>30 November 2021</b>
 
  - property-business-api
