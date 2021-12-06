@@ -1,6 +1,19 @@
 # Income Tax (Making Tax Digital) Changelog
 <details closed>
 
+<summary>
+<b>6 December 2021</b>
+
+- property-business-api
+</summary>
+
+:book: **Endpoint with only documentation available in Sandbox** `v2.0` `Documentation only`
+  - **Create and Amend a Foreign Property Annual Submission [test only]**
+
+</details>
+
+<details closed>
+
  <summary>
  <b>3 December 2021</b>
 
