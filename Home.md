@@ -10,6 +10,11 @@
 :book: **Endpoint with only documentation available in Sandbox** `v2.0` `Documentation only`
   - **Create and Amend a Foreign Property Annual Submission [test only]**
 
+:confetti_ball: **Endpoint available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+  - **Create a Foreign Property Income & Expenses Period Summary [test only]**
+
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
+
 </details>
 
 <details closed>
