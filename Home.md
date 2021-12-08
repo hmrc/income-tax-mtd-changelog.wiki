@@ -2,6 +2,18 @@
 <details closed>
 
 <summary>
+<b>8 December 2021</b>
+
+- individuals-state-benefits-api
+</summary>
+
+ - Added new description for List State Benefits
+
+</details>
+
+<details closed>
+
+<summary>
 <b>6 December 2021</b>
 
 - property-business-api
