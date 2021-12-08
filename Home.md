@@ -7,6 +7,7 @@
 - individuals-state-benefits-api
 </summary>
 
+#### individuals-state-benefits-api
  - Added new description for List State Benefits
 
 </details>
