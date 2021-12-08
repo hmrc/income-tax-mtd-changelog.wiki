@@ -5,10 +5,17 @@
 <b>8 December 2021</b>
 
 - individuals-state-benefits-api
+- property-business-api
 </summary>
 
 #### individuals-state-benefits-api
  - Added new description for List State Benefits
+
+#### property-business-api
+:confetti_ball: **Endpoint available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+  - **List Property Income & Expenses Period Summaries [test only]**
+
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
 
 </details>
 
