@@ -2,6 +2,23 @@
 <details closed>
 
 <summary>
+<b>9 December 2021</b>
+
+- property-business-api
+</summary>
+
+#### property-business-api
+:confetti_ball: **Endpoint available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+  - **Retrieve a Foreign Property Income & Expenditure Period Summary [test only]**
+
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
+
+</details>
+
+<details closed>
+
+
+<summary>
 <b>8 December 2021</b>
 
 - individuals-state-benefits-api
