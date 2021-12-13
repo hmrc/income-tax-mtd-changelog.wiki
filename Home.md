@@ -10,7 +10,7 @@
 #### property-business-api
 :wrench: Documentation and validation updates for `Create and Amend a UK Property Business Annual Submission` `v2.0` `Deployed to Sandbox`:
  - New error `RULE_PROPERTY_INCOME_ALLOWANCE` added to prevent submissions where both `propertyIncomeAllowance` and `privateUseAdjustment` are supplied.
- - Maximum value updated to **1000.00** for `propertyIncomeAllowance` in code and documentation
+ - Maximum value for `propertyIncomeAllowance` updated to **1000.00** in code and documentation
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
 
