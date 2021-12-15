@@ -2,6 +2,22 @@
 <details closed>
 
 <summary>
+<b>15 December 2021</b>
+
+- property-business-api
+</summary>
+
+#### property-business-api
+:confetti_ball: **Endpoint available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+  - **Retrieve a Foreign Property Annual Submission [test only]**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
+
+</details>
+
+<details closed>
+
+<summary>
 <b>14 December 2021</b>
 
 - property-business-api
