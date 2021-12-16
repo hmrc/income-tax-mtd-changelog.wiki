@@ -2,6 +2,25 @@
 <details closed>
 
 <summary>
+<b>16 December 2021</b>
+
+- property-business-api
+</summary>
+
+#### property-business-api
+:wrench: Added consistency in the naming of the field `zeroEmissionsGoodsVehicleAllowance` to four `Property Annual Submission endpoints` `v2.0` `Deployed to Sandbox` `Documentation and code updates`:
+ - Create and Amend a Foreign Property Annual Submission [test only]
+ - Retrieve a Foreign Property Annual Submission [test only]
+ - Create and Amend a UK Property Business Annual Submission [test only]
+ - Retrieve a UK Property Business Annual Submission [test only]
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
+
+</details>
+
+<details closed>
+
+<summary>
 <b>15 December 2021</b>
 
 - property-business-api
