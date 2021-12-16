@@ -8,7 +8,7 @@
 </summary>
 
 #### property-business-api
-:wrench: Added consistency in the naming of the field `zeroEmissionsGoodsVehicleAllowance` to four `Property Annual Submission endpoints` `v2.0` `Deployed to Sandbox` `Documentation and code updates`:
+:wrench: Added consistency in the naming of the field `zeroEmissionsGoodsVehicleAllowance` to four `Property Annual Submission endpoints` `v2.0` `Deployed to Sandbox` `Documentation and Code Updates`:
  - Create and Amend a Foreign Property Annual Submission [test only]
  - Retrieve a Foreign Property Annual Submission [test only]
  - Create and Amend a UK Property Business Annual Submission [test only]
