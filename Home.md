@@ -13,7 +13,7 @@
 The updates in the service guide include:
   * `Set up` heading replaced by `Sign up` with the menu tree updated to only have three sections; `Agent`, `Individual` and `Link software to HMRC`. 
   * Updated content in the `Minimum functionality standards` section with two other sections added; `Bridging software` and `Non-MTD products`
-  * Updated content in the `Declaration` and `Declaration for Agents` sections of `Final Declaration (Crystallisation)`
+  * Updated content in `The Declaration` and `Declaration for Agents` sections of `Final Declaration (Crystallisation)`
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/guides/income-tax-mtd-end-to-end-service-guide/)
 
