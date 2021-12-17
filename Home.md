@@ -8,7 +8,8 @@
 </summary>
 
 #### income-tax-mtd-end-to-end-service-guide
-**:wrench: Service Guide Content Updates** `Content Updates` `Deployed to Production`:
+**:wrench: Service Guide Content Updates** `Content Updates` `Deployed to Production`
+
 The updates in the service guide include:
   * `Setup` section replaced by `Signup` with the menu tree updated to only have three sections; `Agent`, `Individual` and `Link software to HMRC`. 
   * Updated content in the `Minimum functionality standards` section with two other sections added; `Bridging software` and `Non-MTD products`
