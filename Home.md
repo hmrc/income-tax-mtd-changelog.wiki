@@ -11,7 +11,7 @@
 **:wrench: Service Guide Content Updates** `Content Updates` `Deployed to Production`
 
 The updates in the service guide include:
-  * `Setup` section replaced by `Signup` with the menu tree updated to only have three sections; `Agent`, `Individual` and `Link software to HMRC`. 
+  * `Setup` heading replaced by `Signup` with the menu tree updated to only have three sections; `Agent`, `Individual` and `Link software to HMRC`. 
   * Updated content in the `Minimum functionality standards` section with two other sections added; `Bridging software` and `Non-MTD products`
   * Updated content in the `Declaration` and `Declaration for Agents` sections of `Final Declaration (Crystallisation)`
 
