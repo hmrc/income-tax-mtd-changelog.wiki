@@ -9,9 +9,11 @@
 </summary>
 
 #### individual-losses-api
-🎉 **New Endpoint Added** `Amend a Brought Forward Loss ` `v3.0` `Now Available in Sandbox`
+🎉 **New Endpoint Added** `Amend a Brought Forward Loss` `v3.0` `Now Available in Sandbox`
 
-🎉 **New Endpoint Added** `Create a Brought Forward Loss ` `v3.0` `Now Available in Sandbox`
+🎉 **New Endpoint Added** `Create a Brought Forward Loss` `v3.0` `Now Available in Sandbox`
+
+🎉 **New Endpoint Added** `Retrieve A Brought Forward Loss` `v3.0` `Now Available in Sandbox`
 
 </details>
 
