@@ -1,4 +1,18 @@
 # Income Tax (Making Tax Digital) Changelog
+
+<details closed>
+
+<summary>
+<b>4 January 2022</b>
+
+- individual-losses-api
+</summary>
+
+#### individual-losses-api
+🎉 **New Endpoint Added** `Amend a Brought Forward Loss ` `v3.0` `Now Available in Sandbox`
+
+</details>
+
 <details closed>
 
 <summary>
