@@ -15,6 +15,8 @@
 
 🎉 **New Endpoint Added** `Retrieve A Brought Forward Loss` `v3.0` `Now Available in Sandbox`
 
+🎉 **New Endpoint Added** `List Brought Forward Losses` `v3.0` `Now Available in Sandbox`
+
 </details>
 
 <details closed>
