@@ -3,6 +3,20 @@
 <details closed>
 
 <summary>
+<b>7 January 2022</b>
+
+- individual-losses-api
+</summary>
+
+#### individual-losses-api
+
+🎉 **New Endpoint Added** `Create a Loss Claim` `v3.0` `Now Available in Sandbox`
+
+</details>
+
+<details closed>
+
+<summary>
 <b>4 January 2022</b>
 
 - individual-losses-api
@@ -16,20 +30,6 @@
 🎉 **New Endpoint Added** `Retrieve A Brought Forward Loss` `v3.0` `Now Available in Sandbox`
 
 🎉 **New Endpoint Added** `List Brought Forward Losses` `v3.0` `Now Available in Sandbox`
-
-</details>
-
-<details closed>
-
-<summary>
-<b>7 January 2022</b>
-
-- individual-losses-api
-</summary>
-
-#### individual-losses-api
-
-🎉 **New Endpoint Added** `Create a Loss Claim` `v3.0` `Now Available in Sandbox`
 
 </details>
 
