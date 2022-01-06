@@ -14,6 +14,7 @@
 
 🎉 **New Endpoint Added** `Amend a Loss Claim` `v3.0` `Now Available in Sandbox`
 
+🎉 **New Endpoint Added** `Retrieve a Loss Claim` `v3.0` `Now Available in Sandbox`
 </details>
 
 <details closed>
