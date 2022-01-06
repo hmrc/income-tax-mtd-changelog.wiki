@@ -22,6 +22,20 @@
 <details closed>
 
 <summary>
+<b>7 January 2022</b>
+
+- individual-losses-api
+</summary>
+
+#### individual-losses-api
+
+🎉 **New Endpoint Added** `Create a Loss Claim` `v3.0` `Now Available in Sandbox`
+
+</details>
+
+<details closed>
+
+<summary>
 <b>17 December 2021</b>
 
 - income-tax-mtd-end-to-end-service-guide
