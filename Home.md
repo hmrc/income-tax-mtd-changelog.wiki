@@ -43,7 +43,7 @@
 
 :book: **Endpoints with only documentation available in Sandbox** `v3.0` `Documentation only`
   - **Create a Brought Forward Loss**
-  - **Amend a Brought Forward Loss**
+  - **Amend a Brought Forward Loss Amount**
   - **Retrieve a Brought Forward Loss**
   - **List Brought Forward Losses**
 
