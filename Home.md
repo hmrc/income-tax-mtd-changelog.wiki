@@ -12,6 +12,7 @@
 
 :book: **Endpoint with only documentation available in Sandbox** `v3.0` `Documentation only`
   - **List Loss Claims**
+  - **Create Loss Claims**
 
 </details>
 
