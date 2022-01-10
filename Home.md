@@ -3,6 +3,20 @@
 <details closed>
 
 <summary>
+<b>10 January 2022</b>
+
+- individual-losses-api
+</summary>
+
+#### individual-losses-api
+
+🎉 **New Endpoint Added** `List Loss Claims` `v3.0` `Now Available in Sandbox`
+
+</details>
+
+<details closed>
+
+<summary>
 <b>7 January 2022</b>
 
 - individual-losses-api
@@ -15,19 +29,6 @@
 🎉 **New Endpoint Added** `Amend a Loss Claim` `v3.0` `Now Available in Sandbox`
 
 🎉 **New Endpoint Added** `Retrieve a Loss Claim` `v3.0` `Now Available in Sandbox`
-</details>
-
-<details closed>
-
-<summary>
-<b>10 January 2022</b>
-
-- individual-losses-api
-</summary>
-
-#### individual-losses-api
-
-🎉 **New Endpoint Added** `List Loss Claims` `v3.0` `Now Available in Sandbox`
 
 </details>
 
