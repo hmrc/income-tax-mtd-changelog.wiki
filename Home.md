@@ -27,7 +27,7 @@
 
 :book: **Endpoints with only documentation available in Sandbox** `v3.0` `Documentation only`
   - **Amend a Loss Claim Type**
-  - **Retrieve a Loss Claim [test only]**
+  - **Retrieve a Loss Claim**
 
 </details>
 
