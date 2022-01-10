@@ -10,7 +10,8 @@
 
 #### individual-losses-api
 
-🎉 **New Endpoint Added** `List Loss Claims` `v3.0` `Now Available in Sandbox`
+:book: **Endpoint with only documentation available in Sandbox** `v3.0` `Documentation only`
+  - **List Loss Claims**
 
 </details>
 
@@ -24,11 +25,9 @@
 
 #### individual-losses-api
 
-🎉 **New Endpoint Added** `Create a Loss Claim` `v3.0` `Now Available in Sandbox`
-
-🎉 **New Endpoint Added** `Amend a Loss Claim` `v3.0` `Now Available in Sandbox`
-
-🎉 **New Endpoint Added** `Retrieve a Loss Claim` `v3.0` `Now Available in Sandbox`
+:book: **Endpoints with only documentation available in Sandbox** `v3.0` `Documentation only`
+  - **Amend a Loss Claim Type**
+  - **Retrieve a Loss Claim [test only]**
 
 </details>
 
@@ -42,13 +41,11 @@
 
 #### individual-losses-api
 
-🎉 **New Endpoint Added** `Create a Brought Forward Loss` `v3.0` `Now Available in Sandbox`
-
-🎉 **New Endpoint Added** `Amend a Brought Forward Loss` `v3.0` `Now Available in Sandbox`
-
-🎉 **New Endpoint Added** `Retrieve A Brought Forward Loss` `v3.0` `Now Available in Sandbox`
-
-🎉 **New Endpoint Added** `List Brought Forward Losses` `v3.0` `Now Available in Sandbox`
+:book: **Endpoints with only documentation available in Sandbox** `v3.0` `Documentation only`
+  - **Create a Brought Forward Loss**
+  - **Amend a Brought Forward Loss**
+  - **Retrieve a Brought Forward Loss**
+  - **List Brought Forward Losses**
 
 </details>
 
