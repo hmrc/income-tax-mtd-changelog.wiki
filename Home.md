@@ -23,6 +23,9 @@
   * **UK_PROPERTY**
   * **FOREIGN_PROPERTY**
 
+:book: **Endpoint with only documentation available in Sandbox** `v3.0` `Documentation only`
+  - **Delete a Brought Forward Loss**
+
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-losses-api/3.0)
 
 </details>
