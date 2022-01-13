@@ -3,6 +3,33 @@
 <details closed>
 
 <summary>
+<b>13 January 2022</b>
+
+- individual-losses-api
+</summary>
+
+#### individual-losses-api
+
+:wrench: **New Fields and Gov-Test-Scenarios Added** `v3.0` `Deployed to Sandbox`
+* The following mandatory fields have been added to List Brought Forward Losses response:
+  * **businessId**
+  * **typeOfLoss*
+  * **lossAmount**
+  * **taxYearBroughtForwardFrom**
+  * **lastModified**
+
+* The following Gov-Test-Scenarios have been added to List Brought Forward Losses:
+  * **SELF_EMPLOYMENT**
+  * **UK_PROPERTY**
+  * **FOREIGN_PROPERTY**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-losses-api/3.0)
+
+</details>
+
+<details closed>
+
+<summary>
 <b>10 January 2022</b>
 
 - individual-losses-api
@@ -13,6 +40,8 @@
 :book: **Endpoint with only documentation available in Sandbox** `v3.0` `Documentation only`
   - **List Loss Claims**
   - **Create Loss Claims**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-losses-api/3.0)
 
 </details>
 
@@ -29,6 +58,8 @@
 :book: **Endpoints with only documentation available in Sandbox** `v3.0` `Documentation only`
   - **Amend a Loss Claim Type**
   - **Retrieve a Loss Claim**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-losses-api/3.0)
 
 </details>
 
@@ -47,6 +78,8 @@
   - **Amend a Brought Forward Loss Amount**
   - **Retrieve a Brought Forward Loss**
   - **List Brought Forward Losses**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-losses-api/3.0)
 
 </details>
 
