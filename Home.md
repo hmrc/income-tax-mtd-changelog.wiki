@@ -13,7 +13,7 @@
 :wrench: **New Fields and Gov-Test-Scenarios Added** `v3.0` `Deployed to Sandbox`
 * The following mandatory fields have been added to List Brought Forward Losses response:
   * **businessId**
-  * **typeOfLoss*
+  * **typeOfLoss**
   * **lossAmount**
   * **taxYearBroughtForwardFrom**
   * **lastModified**
