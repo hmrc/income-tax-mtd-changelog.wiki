@@ -3,6 +3,24 @@
 <details closed>
 
 <summary>
+<b>18 January 2022</b>
+
+- individual-losses-api
+</summary>
+
+#### individual-losses-api
+
+:book: **Endpoints with only documentation available in Sandbox** `v3.0` `Documentation only`
+  - **Amend Loss Claims Order**
+  - **Delete a Loss Claim**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-losses-api/3.0)
+
+</details>
+
+<details closed>
+
+<summary>
 <b>13 January 2022</b>
 
 - individual-losses-api
@@ -40,7 +58,7 @@ The updates can be found in the documentation on the [developer hub](https://dev
 
 #### individual-losses-api
 
-:book: **Endpoint with only documentation available in Sandbox** `v3.0` `Documentation only`
+:book: **Endpoints with only documentation available in Sandbox** `v3.0` `Documentation only`
   - **List Loss Claims**
   - **Create Loss Claims**
 
