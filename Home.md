@@ -3,6 +3,23 @@
 <details closed>
 
 <summary>
+<b>21 January 2022</b>
+
+- self-assessment-biss-api
+</summary>
+
+#### self-assessment-biss-api
+
+:book: **Endpoints with only documentation available in Sandbox** `v2.0` `Documentation only`
+  - **Retrieve a Business Income Source Summary**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-biss-api/2.0)
+
+</details>
+
+<details closed>
+
+<summary>
 <b>18 January 2022</b>
 
 - individual-losses-api
