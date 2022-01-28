@@ -3,6 +3,24 @@
 <details closed>
 
 <summary>
+<b>28 January 2022</b>
+
+- self-assessment-bsas-api
+</summary>
+
+#### self-assessment-bsas-api v3.0
+
+🎉 New v3.0 endpoints - `sandbox`
+  - **Retrieve a Self-Employment Business Source Adjustable Summary**
+  - **Retrieve a UK Property Business Source Adjustable Summary**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+
+</details>
+
+<details closed>
+
+<summary>
 <b>21 January 2022</b>
 
 - self-assessment-biss-api
