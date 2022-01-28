@@ -8,9 +8,9 @@
 - self-assessment-bsas-api
 </summary>
 
-#### self-assessment-bsas-api `v3.0`
+#### self-assessment-bsas-api
 
-🎉 New v3.0 endpoints - `sandbox`
+:book: **Endpoints with only documentation available in Sandbox** `v3.0` `Documentation only`
   - **Retrieve a Self-Employment Business Source Adjustable Summary**
   - **Retrieve a UK Property Business Source Adjustable Summary**
 
