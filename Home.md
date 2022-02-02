@@ -1,5 +1,23 @@
 # Income Tax (Making Tax Digital) Changelog
 
+
+<details closed>
+
+<summary>
+<b>2 February 2022</b>
+
+- property-business-api
+</summary>
+
+:wrench: **New error RULE_TYPE_OF_BUSINESS_INCORRECT and corresponding Gov-Test-Scenario** `v2.0` `Deployed to Sandbox`
+  - **Create a Foreign Property Income & Expenses Period Summary [test only]**
+  - **Create a UK Property Income & Expenses Period Summary [test only]**
+
+The documentation for these new resources can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
+
+</details>
+
+
 <details closed>
 
 <summary>
@@ -63,7 +81,7 @@ The updates can be found in the documentation on the [developer hub](https://dev
 
 #### individual-losses-api
 
-:wrench: **New Fields and Gov-Test-Scenarios Added** `v3.0` `Deployed to Sandbox`
+:wrench: **New Fields and Gov-Test-Scenarios Added**  
 * The following mandatory fields have been added to List Brought Forward Losses response:
   * **businessId**
   * **typeOfLoss**
