@@ -1,5 +1,18 @@
 # Income Tax (Making Tax Digital) Changelog
 
+<details closed>
+<summary>
+<b>4 February 2022</b>
+
+- self-assessment-bsas-api
+</summary>
+
+:wrench: **Updated HATEOAS links** `v3.0` `Deployed to Sandbox`
+  - **Retrieve a Self-Employment Business Source Adjustable Summary**
+  - **Retrieve a UK Property Business Source Adjustable Summary**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+</details>
 
 <details closed>
 
