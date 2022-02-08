@@ -2,6 +2,20 @@
 
 <details closed>
 <summary>
+<b>8 February 2022</b>
+
+- self-assessment-bsas-api
+</summary>
+
+:wrench: **Removed rentReceived field** `v3.0` `Deployed to Sandbox`
+  - **Retrieve a UK Property Business Source Adjustable Summary**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+</details>
+
+<details closed>
+
+<summary>
 <b>4 February 2022</b>
 
 - self-assessment-bsas-api
