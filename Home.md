@@ -21,7 +21,7 @@ The updates can be found in the documentation on the [developer hub](https://dev
   * The following updates were made to Retrieve Self Assessment Tax Calculation Allowances, Deductions and Reliefs response:
     * The 404 NO_ALLOWANCES_DEDUCTIONS_RELIEFS_EXIST error will no longer be returned
     * A 200 success response with an empty details will now be returned in the event that no data exists for allowances, deductions and reliefs
-    *  Gov-Test-Scenario NO_ALLOWANCES_DEDUCTIONS_RELIEFS_EXIST updated to return a success with a note added in the scenario section of the documentation for this Gov-Test-Scenario
+    *  Gov-Test-Scenario NO_ALLOWANCES_DEDUCTIONS_RELIEFS_EXIST updated to return a success with a note added in the scenario section of the documentation.
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/2.0)
 </details>
