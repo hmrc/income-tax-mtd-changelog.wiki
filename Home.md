@@ -8,7 +8,7 @@
 
 #### self-assessment-bsas-api
 
-:book: **Endpoints with only documentation available in Sandbox** `v3.0` `Documentation only`
+:book: **Endpoint with only documentation available in Sandbox** `v3.0` `Documentation only`
   - **List Business Source Adjustable Summaries**
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
