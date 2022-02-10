@@ -1,6 +1,22 @@
 # Income Tax (Making Tax Digital) Changelog
 
+<summary>
+<b>10 February 2022</b>
+
+- self-assessment-bsas-api
+</summary>
+
+#### self-assessment-bsas-api
+
+:book: **Endpoints with only documentation available in Sandbox** `v3.0` `Documentation only`
+  - **List Business Source Adjustable Summaries**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+
+</details>
+
 <details closed>
+
 <summary>
 <b>8 February 2022</b>
 
