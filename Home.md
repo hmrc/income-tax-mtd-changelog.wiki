@@ -1,5 +1,5 @@
 # Income Tax (Making Tax Digital) Changelog
-
+<details closed>
 <summary>
 <b>10 February 2022</b>
 
