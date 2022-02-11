@@ -1,6 +1,31 @@
 # Income Tax (Making Tax Digital) Changelog
 <details closed>
 <summary>
+<b>11 February 2022</b>
+
+- self-assessment-api
+- self-assessment-bsas-api
+</summary>
+
+#### self-assessment-api
+
+:wrench: **Updated description and example capitalAllowanceSingleAssetPool field** `v2.0` `Deployed to Sandbox`
+  - **Get a self-employment annual summary**
+  - **Amend a self-employment annual summary**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-api/2.0)
+
+#### self-assessment-bsas-api
+
+:wrench: **Updated description and example capitalAllowanceSingleAssetPool field** `v3.0` `Deployed to Sandbox`
+  - **Retrieve a Self Employment Business Source Adjustable Summary (BSAS)**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+
+</details>
+
+<details closed>
+<summary>
 <b>10 February 2022</b>
 
 - self-assessment-bsas-api
