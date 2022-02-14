@@ -1,4 +1,36 @@
 # Income Tax (Making Tax Digital) Changelog
+
+<details closed>
+<summary>
+<b>14 February 2022</b>
+
+- self-assessment-api
+</summary>
+
+#### self-assessment-api
+
+:wrench: Updates to the following endpoints `v2.0` `Deployed to Sandbox`
+  1. **Get a self-employment annual summary**
+  2. **Amend a self-employment annual summary**
+     * Updated max value of `1000.00` for allowances.tradingAllowance
+     * Removal of field nonFinancials.payVoluntaryClass2Nic
+ 
+ℹ️<br>
+[Self Assessment API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-api/2.0) UK Property periodics and annuals endpoints are available for tax years up to 2021-22.<br>
+Future years are supported by the [Property Business API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0).<br>
+ 
+  3. **Create a non-FHL UK property update period**
+  4. **Get a non-FHL UK property business annual summary**
+  5. **Amend a non-FHL UK property business annual summary**
+  6. **Create a FHL UK property update period**
+  7. **Get a FHL UK property business annual summary**
+  8. **Amend a FHL UK property business annual summary**
+     * New error `RULE_TAX_YEAR_NOT_SUPPORTED` when using tax year 2022-23 onwards.
+     * New Gov-Test-Scenario header `RULE_TAX_YEAR_NOT_SUPPORTED`.
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-api/2.0)
+</details>
+
 <details closed>
 <summary>
 <b>11 February 2022</b>
