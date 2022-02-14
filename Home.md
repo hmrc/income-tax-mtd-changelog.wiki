@@ -5,6 +5,7 @@
 <b>14 February 2022</b>
 
 - self-assessment-api
+- self-assessment-bsas-api
 </summary>
 
 #### self-assessment-api
@@ -29,6 +30,19 @@ Future years are supported by the [Property Business API](https://developer.serv
      * New Gov-Test-Scenario header `RULE_TAX_YEAR_NOT_SUPPORTED`.
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-api/2.0)
+
+#### self-assessment-bsas-api
+
+:wrench: **Add RULE_TYPE_OF_BUSINESS_INCORRECT error for retrievals endpoints (to match corresponding submission endpoints)** `v3.0` `Deployed to Sandbox`
+  - **Retrieve a Self Employment Business Source Adjustable Summary (BSAS)**
+     - Error replaces RULE_NOT_SELF_EMPLOYMENT
+  - **Retrieve a UK Property Business Source Adjustable Summary (BSAS)**
+     - Error replaces RULE_NOT_UK_PROPERTY
+  - **Retrieve a Foreign Property Business Source Adjustable Summary (BSAS)**
+     - Error replaces RULE_NOT_FOREIGN_PROPERTY
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+
 </details>
 
 <details closed>
