@@ -9,7 +9,7 @@
 
 #### self-assessment-bsas-api
 
-:confetti_ball: **Endpoints available for testing in Sandbox** `v3.0` `Documentation + Deployed to Sandbox`
+:confetti_ball: Endpoints available for testing in Sandbox `v3.0` `Documentation + Deployed to Sandbox`
   - **List Business Source Adjustable Summaries**
   - **Trigger a Business Source Adjustable Summary**
 
