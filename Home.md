@@ -23,7 +23,7 @@ The updates can be found in the documentation on the [developer hub](https://dev
   * MATCHING_RESOURCE_NOT_FOUND updated to NOT_FOUND
   * The addition of the new Gov-Test-Scenarios CONSOLIDATED_EXPENSES and MISMATCHED_END_DATE.
 
-The updates can be found in the documentation on the [https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-business-eops-api/1.0)
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-business-eops-api/1.0)
 
 </details>
 
