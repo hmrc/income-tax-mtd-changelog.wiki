@@ -2,6 +2,22 @@
 
 <details closed>
 <summary>
+<b>16 February 2022</b>
+
+- self-assessment-bsas-api
+</summary>
+
+#### self-assessment-bsas-api
+
+:confetti_ball: Endpoints available for testing in Sandbox `v3.0` `Documentation + Deployed to Sandbox`
+  - **Submit a Foreign Property Business Accounting Adjustments**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+
+</details>
+
+<details closed>
+<summary>
 <b>15 February 2022</b>
 
 - self-assessment-bsas-api
