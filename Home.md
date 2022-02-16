@@ -5,14 +5,25 @@
 <b>16 February 2022</b>
 
 - self-assessment-bsas-api
+- individuals-business-eops-api
 </summary>
 
 #### self-assessment-bsas-api
 
-:confetti_ball: Endpoints available for testing in Sandbox `v3.0` `Documentation + Deployed to Sandbox`
+:book: **Endpoint with only documentation available in Sandbox** `v3.0` `Documentation only`
   - **Submit a Foreign Property Business Accounting Adjustments**
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+
+#### individuals-business-eops-api
+
+:wrench: **Gov-Test-Scenario Updates** `v1.0` `Deployed to Sandbox`  
+* The updates to the Gov-Test-Scenarios for `Submit End of Period Statement for a Business` include the following:
+  * The removal of `RULE_` prefix from Gov-Test-Scenarios
+  * MATCHING_RESOURCE_NOT_FOUND updated to NOT_FOUND
+  * The addition of the new Gov-Test-Scenarios CONSOLIDATED_EXPENSES and MISMATCHED_END_DATE.
+
+The updates can be found in the documentation on the [https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-business-eops-api/1.0)
 
 </details>
 
@@ -25,8 +36,7 @@ The updates can be found in the documentation on the [developer hub](https://dev
 
 #### self-assessment-bsas-api
 
-:confetti_ball: Endpoints available for testing in Sandbox `v3.0` `Documentation + Deployed to Sandbox`
-  - **List Business Source Adjustable Summaries**
+:book: **Endpoint with only documentation available in Sandbox** `v3.0` `Documentation only`
   - **Trigger a Business Source Adjustable Summary**
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
