@@ -23,6 +23,13 @@ The updates can be found in the documentation on the [developer hub](https://dev
 :book: **Endpoint with only documentation available in Sandbox** `v3.0` `Documentation only`
   - **Submit UK Property Accounting Adjustments**
 
+
+:wrench: **Update to the following endpoint** `v3.0` `Deployed to Sandbox`  
+  - **Retrieve a UK Property Business Source Adjustable Summary**
+  - **Submit UK Property Accounting Adjustments**
+  
+  Url changed to state 'uk-property' instead of 'property'
+  
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
 
 </details>
