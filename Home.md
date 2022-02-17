@@ -2,7 +2,7 @@
 
 <details closed>
 <summary>
-<b>16 February 2022</b>
+<b>17 February 2022</b>
 
 - individuals-income-received-api
 </summary>
@@ -10,6 +10,7 @@
 #### individuals-income-received-api
 
 :wrench: **Updates to the following endpoint** `v1.0` `Deployed to Sandbox`  
+
 Retrieve All CGT Residential Property Disposals and Overrides
   * The removal of the 'ppdReturnCharge' field in 'MultiplePropertyDisposals' and 'SinglePropertyDisposals' objects
   * The addition of the 'ppdYearToDate' in the 'PpdService' object
