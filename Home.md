@@ -5,6 +5,7 @@
 <b>17 February 2022</b>
 
 - individuals-income-received-api
+- self-assessment-bsas-api
 </summary>
 
 #### individuals-income-received-api
@@ -16,6 +17,13 @@ Retrieve All CGT Residential Property Disposals and Overrides
   * The addition of the 'ppdYearToDate' in the 'PpdService' object
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-business-eops-api/1.0)
+
+#### self-assessment-bsas-api
+
+:book: **Endpoint with only documentation available in Sandbox** `v3.0` `Documentation only`
+  - **Submit UK Property Accounting Adjustments**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
 
 </details>
 
@@ -30,7 +38,7 @@ The updates can be found in the documentation on the [developer hub](https://dev
 #### self-assessment-bsas-api
 
 :book: **Endpoint with only documentation available in Sandbox** `v3.0` `Documentation only`
-  - **Submit a Foreign Property Business Accounting Adjustments**
+  - **Submit Foreign Property Accounting Adjustments**
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
 
