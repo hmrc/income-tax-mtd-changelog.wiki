@@ -24,7 +24,7 @@ The updates can be found in the documentation on the [developer hub](https://dev
   - **Submit UK Property Accounting Adjustments**
 
 
-:wrench: **Update to the following endpoint** `v3.0` `Deployed to Sandbox`  
+:wrench: **Update to the following endpoints** `v3.0` `Documentation only`
   - **Retrieve a UK Property Business Source Adjustable Summary**
   - **Submit UK Property Accounting Adjustments**
   
