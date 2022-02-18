@@ -4,6 +4,27 @@
 <summary>
 <b>17 February 2022</b>
 
+- self-assessment-bsas-api
+</summary>
+
+#### self-assessment-bsas-api
+
+:book: **Documentation updated for the following endpoints** `v3.0` `Deployed to Sandbox`
+  - **Retrieve a UK Property Business Source Adjustable Summary**
+    - Field `inputs.submissionPeriods` marked as mandatory (as per Foreign Property and Self-Employment endpoints)  
+  
+  - **Retrieve a UK Property Business Source Adjustable Summary**, **Retrieve a Foreign Property Business Source Adjustable Summary**
+and **Retrieve a Self-Employment Property Business Source Adjustable Summary**
+    - Field `inputs.typeOfBusiness` marked as mandatory
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+
+</details>
+
+<details closed>
+<summary>
+<b>17 February 2022</b>
+
 - individuals-income-received-api
 - self-assessment-bsas-api
 </summary>
