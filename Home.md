@@ -9,7 +9,7 @@
 
 #### self-assessment-bsas-api
 
-:book: **Documentation updated for the following endpoints** `v3.0` `Deployed to Sandbox`
+:book: **Documentation updated for the following endpoints** `v3.0` `Documentation only `
   - **Retrieve a UK Property Business Source Adjustable Summary**
     - Field `inputs.submissionPeriods` marked as mandatory (as per Foreign Property and Self-Employment endpoints)  
   
