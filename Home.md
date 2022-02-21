@@ -2,6 +2,21 @@
 
 <details closed>
 <summary>
+<b>21 February 2022</b>
+
+- self-assessment-bsas-api
+</summary>
+
+#### self-assessment-bsas-api
+
+:book: **Documentation updated for the following endpoints** `v3.0` `Documentation only `
+  - **Retrieve a Foreign Property Business Source Adjustable Summary**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+</details>
+
+<details closed>
+<summary>
 <b>17 February 2022</b>
 
 - self-assessment-bsas-api
