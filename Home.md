@@ -5,6 +5,7 @@
 <b>22 February 2022</b>
 
 - self-assessment-bsas-api
+- individuals-business-eops-api
 </summary>
 
 #### self-assessment-bsas-api
@@ -21,6 +22,12 @@
        - adjustedSummaryCalculation.countryLevelDetail.adjustedIncomeTaxLoss
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+
+#### individuals-business-eops-api
+:wrench: **Updates to the following endpoint** `v1.0` `Testable in Sandbox`
+  - **Submit End of Period Statement for a Business**
+     - New error RULE_BUSINESS_VALIDATION_FAILURE, with Gov-Test-Scenario.
+
 </details>
 
 <details closed>
