@@ -9,8 +9,16 @@
 
 #### self-assessment-bsas-api
 
-:confetti_ball: **Endpoint available for testing in Sandbox** `v3.0` `Documentation + Testable in Sandbox`
-  - **Submit Self-Employment Accounting Adjustments [test only]**
+:book: **Endpoint with only documentation available in Sandbox** `v3.0` `Documentation only`
+  - **Submit Self-Employment Accounting Adjustments**
+
+:wrench: **Updates to the following endpoint** `v3.0` `Documentation only`
+  - **Retrieve a Foreign Property Business Source Adjustable Summary**
+     - The following fields have been updated from integers to decimals for Foreign Non-FHL
+       - adjustableSummaryCalculation.countryLevelDetail.taxableProfit
+       - adjustableSummaryCalculation.countryLevelDetail.adjustedIncomeTaxLoss
+       - adjustedSummaryCalculation.countryLevelDetail.taxableProfit
+       - adjustedSummaryCalculation.countryLevelDetail.adjustedIncomeTaxLoss
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
 </details>
