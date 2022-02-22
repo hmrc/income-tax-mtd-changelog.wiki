@@ -2,6 +2,21 @@
 
 <details closed>
 <summary>
+<b>22 February 2022</b>
+
+- self-assessment-bsas-api
+</summary>
+
+#### self-assessment-bsas-api
+
+:confetti_ball: **Endpoint available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+  - **Submit Self-Employment Accounting Adjustments [test only]**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+</details>
+
+<details closed>
+<summary>
 <b>21 February 2022</b>
 
 - self-assessment-bsas-api
