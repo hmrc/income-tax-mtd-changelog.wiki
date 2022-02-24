@@ -2,6 +2,50 @@
 
 <details closed>
 <summary>
+<b>24 February 2022</b>
+
+- self-assessment-bsas-api
+- individual-losses-api
+</summary>
+
+#### self-assessment-bsas-api
+
+🎉 **New API Version - `v3.0` `Now Available in Sandbox`**
+
+:confetti_ball: **Endpoints available for testing in Sandbox** `v3.0` `Documentation + Testable in Sandbox`
+  - **List Business Source Adjustable Summaries**
+  - **Trigger a Business Source Adjustable Summary**
+  - **Retrieve a Self Employment Business Source Adjustable Summary (BSAS)**
+  - **Submit Self-Employment Accounting Adjustments**
+  - **Retrieve a UK Property Business Source Adjustable Summary (BSAS)**
+  - **Submit UK Property Accounting Adjustments**
+  - **Retrieve a Foreign Property Business Source Adjustable Summary (BSAS)**
+  - **Submit Foreign Property Accounting Adjustments**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+
+#### individual-losses-api
+🎉 **New API Version - `v3.0` `Now Available in Sandbox`**
+
+:confetti_ball: **Endpoints available for testing in Sandbox** `v3.0` `Documentation + Testable in Sandbox`
+  - **List Brought Forward Losses**
+  - **Create a Brought Forward Loss**
+  - **Retrieve a Brought Forward Loss**
+  - **Delete a Brought Forward Loss**
+  - **Amend a Brought Forward Loss Amount**
+  - **List Loss Claims**
+  - **Create a Loss Claim**
+  - **Retrieve a Loss Claim**
+  - **Delete a Loss Claim**
+  - **Amend a Loss Claim Type**
+  - **Amend Loss Claims Order**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-losses-api/3.0)
+
+</details>
+
+<details closed>
+<summary>
 <b>22 February 2022</b>
 
 - self-assessment-bsas-api
