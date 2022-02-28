@@ -14,6 +14,10 @@
 - new gov-test-scenario added (NOT_FOUND)
 - new error - MATCHING_RESOURCE_NOT_FOUND
 
+🔧 **Ignore Employment Expenses** `v1.0` `Sandbox`
+- new gov-test-scenario added (NOT_FOUND)
+- new error - MATCHING_RESOURCE_NOT_FOUND
+
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-expenses-api/1.0)
 
 #### self-assessment-biss-api
