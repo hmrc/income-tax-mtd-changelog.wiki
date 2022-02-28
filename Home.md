@@ -5,6 +5,7 @@
 <b>28 February 2022</b>
 
 - individuals-expenses-api
+- self-assessment-biss-api
 </summary>
 
 #### individuals-expenses-api
@@ -14,6 +15,13 @@
 - new error - MATCHING_RESOURCE_NOT_FOUND
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-expenses-api/1.0)
+
+#### self-assessment-biss-api
+
+:book: **Retrieve Business Income Source Summary** `v2.0` `Sandbox`
+- Added RULE_NO_INCOME_SUBMISSIONS_EXIST error and gov-test-scenario to Documentation
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-biss-api/2.0)
 
 </details>
 
