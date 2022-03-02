@@ -12,7 +12,7 @@
 :wrench: **Updates to the following endpoint** `v1.0` `Deployed to Sandbox`  
 
 - Retrieve an Employment
-  - The addition of the optional boolean field 'occupationalPension'
+  - The addition of the optional boolean field `occupationalPension`
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
 
