@@ -2,6 +2,24 @@
 
 <details closed>
 <summary>
+<b>2 March 2022</b>
+
+- individuals-income-received-api
+</summary>
+
+#### individuals-income-received-api
+
+:wrench: **Updates to the following endpoint** `v1.0` `Deployed to Sandbox`  
+
+- Retrieve an Employment
+  - The addition of the optional boolean field 'occupationalPension'
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
+
+</details>
+
+<details closed>
+<summary>
 <b>28 February 2022</b>
 
 - individuals-expenses-api
