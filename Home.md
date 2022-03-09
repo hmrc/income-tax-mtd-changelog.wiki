@@ -2,6 +2,35 @@
 
 <details closed>
 <summary>
+<b>9 March 2022</b>
+
+- self-assessment-api
+- property-business-api
+</summary>
+
+#### self-assessment-api
+
+:wrench: **Updates to the following endpoint** `r3` `Deployed to Sandbox`  
+
+- Update and Retrieve Properties (both FHL and Other) Annual Summary
+- Update and Retrieve Self-Employment Annual Summary
+  - `lossBroughtForward` element has been removed from `adjustments`
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-api/2.0)
+
+#### property-business-api
+
+:wrench: **Updates to the following endpoint** `all versions` `Deployed to Sandbox`  
+
+- Amend and Retrieve Annual Summary
+  - `lossBroughtForward` element has been removed from `adjustments`
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
+
+</details>
+
+<details closed>
+<summary>
 <b>2 March 2022</b>
 
 - individuals-income-received-api
