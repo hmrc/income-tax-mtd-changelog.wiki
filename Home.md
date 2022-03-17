@@ -2,6 +2,26 @@
 
 <details closed>
 <summary>
+<b>17 March 2022</b>
+
+- self-assessment-bsas-api
+</summary>
+
+#### self-assessment-bsas-api
+
+:wrench: **Updates to the following endpoint** `v3` `Deployed to Sandbox`  
+
+- Retrieve a Self-Employment Business Source Adjustable Summary (BSAS)
+  - the `goodAndServicesOwnUse` field has been renamed `goodsAndServicesOwnUse` (in `adjustableSummaryCalculation.additions` and in `adjustedSummaryCalculation.additions`)
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+
+</details>
+
+
+
+<details closed>
+<summary>
 <b>9 March 2022</b>
 
 - self-assessment-api
