@@ -2,6 +2,27 @@
 
 <details closed>
 <summary>
+<b>21 March 2022</b>
+
+- self-assessment-bsas-api
+</summary>
+
+#### self-assessment-bsas-api
+
+:wrench: **Updates to the following endpoint** `v3` `Deployed to Sandbox`  
+
+- Retrieve a Self-Employment Business Source Adjustable Summary (BSAS)
+  - `taxableProfit` and `adjustedIncomeTaxLoss` in `adjustableSummaryCalculation` changed to integers
+  - `adjustedSummaryCalculation` object changed to optional
+  - `costOfGoodsBoughtDisallowable` in `adjustedSummaryCalculation.additions` renamed to `costOfGoodsDisallowable`
+  - Responses section updated to include three examples; Full expenses, Consolidated Expenses and Trading Allowance.
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+
+</details>
+
+<details closed>
+<summary>
 <b>17 March 2022</b>
 
 - self-assessment-bsas-api
