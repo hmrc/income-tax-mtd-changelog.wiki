@@ -2,6 +2,21 @@
 
 <details closed>
 <summary>
+<b>23 March 2022</b>
+
+- self-employment-business-api
+</summary>
+
+#### self-employment-business-api
+
+:book: **Documentation updated for the following endpoints** `v1.0` `Documentation only `
+  - **Create and Amend Self-Employment Annual Submission**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-employment-business-api/1.0)
+</details>
+
+<details closed>
+<summary>
 <b>21 March 2022</b>
 
 - self-assessment-bsas-api
@@ -38,8 +53,6 @@ The updates can be found in the documentation on the [developer hub](https://dev
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
 
 </details>
-
-
 
 <details closed>
 <summary>
