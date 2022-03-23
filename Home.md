@@ -1,5 +1,55 @@
 # Income Tax (Making Tax Digital) Changelog
 
+
+***
+
+
+<details closed>
+<summary>
+<b>23 March 2022</b>
+
+`Now Available in Production`
+
+New API versions:
+- individual-losses-api `v3.0`
+- self-assessment-biss-api `v2.0`
+- self-assessment-bsas-api `v3.0`
+- property-business-api `v2.0`
+
+Updates:
+- self-assessment-api `v2.0`
+- individuals-income-received-api `v1.0`
+- individuals-business-eops-api `v1.0`
+
+</summary>
+
+#### individual-losses-api v3.0 [documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-losses-api/3.0)
+:wrench: Business ID is now mandatory for UK Property.
+
+#### self-assessment-biss-api v2.0 [documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-biss-api/2.0)
+:wrench: Business ID is now mandatory for UK Property. Redesigned endpoint.
+
+#### self-assessment-bsas-api v3.0 [documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-bsas-api/3.0)
+:wrench: Additional fields and redesigned 'summary' response.
+
+#### property-business-api v2.0 [documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
+:wrench: Additional fields for Foreign Property. Additional endpoints for UK Property for tax years 2022-23 onwards. For UK property previous years, continue to use self-assessment-api.
+
+#### self-assessment-api v2.0 [documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-api/2.0)
+:wrench: Additional tax year rules for UK Property periods and annuals, which support up to tax year 2021-22. Additional rules for self-employment annuals regarding the field 'tradingIncomeAllowance'.
+
+#### individuals-income-received-api v1.0 [documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
+:wrench: Retrieve All CGT Residential Property Disposals and Overrides (Includes PPD and Non-PPD) updated with new field 'ppdYearToDate'.
+
+#### individuals-business-eops-api v1.0 [documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-business-eops-api/1.0)
+:wrench: Additional errors added. 
+
+</details>
+
+
+***
+
+
 <details closed>
 <summary>
 <b>21 March 2022</b>
