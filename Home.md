@@ -6,7 +6,7 @@
 
 <details closed>
 <summary>
-<b>23 March 2022</b>
+<b>22 March 2022</b>
 
 `Now Available in Production`
 
