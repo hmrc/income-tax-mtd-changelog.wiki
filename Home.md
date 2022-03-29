@@ -9,7 +9,7 @@
 
 - All MTD Repositories
 
-📦 Upgraded dependencies and plugins in all MTD repositories
+###📦 Upgraded dependencies and plugins
 
 </summary>
 
