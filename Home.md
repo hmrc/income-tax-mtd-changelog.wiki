@@ -1,6 +1,8 @@
 # Income Tax (Making Tax Digital) Changelog
 
 
+***
+
 <details closed>
 <summary>
 <b>29 March 2022</b>
@@ -10,9 +12,6 @@
 </summary>
 
 </details>
-
-
-***
 
 <details closed>
 <summary>
