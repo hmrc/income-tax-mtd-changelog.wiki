@@ -1,8 +1,18 @@
 # Income Tax (Making Tax Digital) Changelog
 
 
-***
+<details closed>
+<summary>
+<b>29 March 2022</b>
 
+📦 Upgraded dependencies and plugins in all MTD repositories
+
+</summary>
+
+</details>
+
+
+***
 
 <details closed>
 <summary>
