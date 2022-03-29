@@ -6,9 +6,9 @@
 <details closed>
 <summary>
 
-- All MTD Respositories
-
 <b>29 March 2022</b>
+
+- All MTD Repositories
 
 📦 Upgraded dependencies and plugins in all MTD repositories
 
