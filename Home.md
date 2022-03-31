@@ -5,6 +5,22 @@
 
 <details closed>
 <summary>
+<b>31 March 2022</b>
+
+- self-employment-business-api
+
+</summary>
+
+#### self-employment-business-api
+
+🎉 **Endpoint Added** `Delete Self-Employment Annual Submission` `v1.0` `Now Available in Sandbox`
+* The following endpoint has been added and is now available to use in Sandbox:
+  * **Delete Self-Employment Annual Submission**  
+
+</details>
+
+<details closed>
+<summary>
 <b>30 March 2022</b>
 
 - individuals-income-received-api
