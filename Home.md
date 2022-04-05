@@ -15,7 +15,7 @@
 
 #### individuals-income-received-api [documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
 
-:wrench: **Updates to the following endpoint** `v1.0`
+:wrench: **Updates to the following endpoint** `v1.0` `Available in Production`
 - Delete a Custom Employment
   - New error (RULE_DELETE_FORBIDDEN) when attempting to delete an HMRC held employment
   - Corresponding new Gov-Test-Scenario (DELETE_FORBIDDEN) 
