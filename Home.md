@@ -1,9 +1,34 @@
 # Income Tax (Making Tax Digital) Changelog
 
+<details closed>
+<summary>
+<b>14 April 2022</b>
 
-***
+- property-business-api
+- self-assessment-biss-api
+- individual-losses-api
+- self-assessment-bsas-api
 
+</summary>
 
+#### property-business-api, self-assessment-biss-api, individual-losses-api, and self-assessment-bsas-api
+** ✂️ Deprecation of API versions** `API version Deprecation` `Deployed to Production`
+* The following API versions have been deprecated:
+
+  #### property-business-api
+   * **Property Business API V1.0**
+
+  #### self-assessment-biss-api
+   * **Business Income Source Summary API V1.0**
+
+  #### individual-losses-api
+   * **Individual Losses API V2.0**
+
+  #### self-assessment-bsas-api
+   * **Business Source Adjustable Summary API V2.0**
+
+These deprecated versions cannot be subscribed to any longer. However, they can be called if the subscription was made before this status change. 
+</details>
 
 <details closed>
 <summary>
@@ -862,7 +887,7 @@ The documentation for these new resources can be found on the [developer hub](ht
    * **Individual Calculations API V1.0**
 
   #### self-assessment-bsas-api
-   * **Business Income Source Summary API V1.0**
+   * **Business Source Adjustable Summary V1.0**
 
 </details>
 
