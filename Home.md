@@ -12,7 +12,7 @@
 </summary>
 
 #### property-business-api, self-assessment-biss-api, individual-losses-api, and self-assessment-bsas-api
- ✂️ ** Deprecation of API versions** `API version Deprecation` `Deployed to Production`
+**✂️ Deprecation of API versions** `API version Deprecation` `Deployed to Production`
 * The following API versions have been deprecated:
 
   #### property-business-api
