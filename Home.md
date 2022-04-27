@@ -2,6 +2,26 @@
 
 <details closed>
 <summary>
+ <b>27 April 2022</b>
+
+ - individual-losses-api
+ - self-assessment-biss-api
+ </summary>
+
+#### individual-losses-api and self-assessment-biss-api
+**⛔️ Retirement of API versions** `API version retirement` `No Longer Available in Sandbox and Production`
+* The following API versions have been retired and are no longer available in Sandbox and Production:
+
+  #### individual-losses-api
+   * **Individual Losses API V2.0**
+
+  #### self-assessment-biss-api
+   * **Business Income Source Summary V1.0**
+
+</details>
+
+<details closed>
+<summary>
 <b>14 April 2022</b>
 
 - property-business-api
