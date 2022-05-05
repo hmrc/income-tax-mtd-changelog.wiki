@@ -2,6 +2,20 @@
 
 <details closed>
 <summary>
+ <b>05 May 2022</b>
+
+ - self-assessment-accounts-api
+ </summary>
+
+#### self-assessment-accounts-api
+:wrench: **Updates to the following endpoint** `v1.0` `Available in Production`
+- Retrieve Coding Out Underpayments and Create or Amend Coding Out Underpayments
+  - Updated mapping to downstream field componentIdentifier -  changed from Number to String
+</details>
+
+<details closed>
+
+<summary>
  <b>27 April 2022</b>
 
  - individual-losses-api
