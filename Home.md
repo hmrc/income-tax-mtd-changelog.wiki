@@ -2,6 +2,27 @@
 
 <details closed>
 <summary>
+ <b>17 May 2022</b>
+
+ - individual-calculations-api
+ </summary>
+
+#### individual-calculations-api
+
+🎉 **New API Version - `v3.0` `Now Available in Sandbox`**
+
+:confetti_ball: **Endpoints available for testing in Sandbox** `v3.0` `Documentation + Testable in Sandbox`
+  - **List Self Assessment Tax Calculations**
+  - **Trigger a Self Assessment Tax Calculation**
+  - **Retrieve a Self Assessment Tax Calculation**
+  - **Submit a Self Assessment Final Declaration**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/3.0)
+
+</details>
+
+<details closed>
+<summary>
  <b>27 April 2022</b>
 
  - individual-losses-api
