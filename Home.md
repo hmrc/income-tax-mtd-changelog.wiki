@@ -2,6 +2,21 @@
 
 <details closed>
 <summary>
+ <b>23 May 2022</b>
+
+ - individuals-income-received-api
+ </summary>
+
+#### individuals-income-received-api `v1.0`
+
+The field occupationalPension will now be returned for customer added employments
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-income-received-api/1.0)
+
+</details>
+
+<details closed>
+<summary>
  <b>17 May 2022</b>
 
  - individual-calculations-api
