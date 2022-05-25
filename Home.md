@@ -4,6 +4,25 @@
 <summary>
  <b>25 May 2022</b>
 
+ - individual-business-eops-api
+ </summary>
+
+#### individual-business-eops-api
+
+🎉 **New API Version - `v2.0` `Now Available in Sandbox`**
+
+:confetti_ball: **Endpoint available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+  - **Submit End of Period Statement for a Business**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-business-eops-api/2.0)
+
+</details>
+
+
+<details closed>
+<summary>
+ <b>25 May 2022</b>
+
  - individual-calculations-api
  </summary>
 
