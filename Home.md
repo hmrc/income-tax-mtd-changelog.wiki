@@ -2,6 +2,26 @@
 
 <details closed>
 <summary>
+ <b>25 May 2022</b>
+
+ - individual-calculations-api
+ </summary>
+
+#### individual-calculations-api
+
+:wrench: **Updates to the following endpoint `v3.0`**
+
+  - **Retrieve a Self Assessment Tax Calculation**
+    - `type` in inputs.allowancesReliefsAndDeductions array changed to optional
+    - `dtaRate` in calculation.reliefs.foreignTaxCreditRelief.foreignTaxCreditReliefDetail array now allows decimal values up to 2 decimal places
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/3.0)
+
+</details>
+
+
+<details closed>
+<summary>
  <b>23 May 2022</b>
 
  - individuals-income-received-api
