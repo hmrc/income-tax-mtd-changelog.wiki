@@ -1,21 +1,5 @@
 # Income Tax (Making Tax Digital) Changelog
 
-<details closed>
-<summary>
- <b>31 May 2022</b>
-
- - self-employment-business-api
- </summary>
-
-#### self-employment-business-api
-
-🎉 **Reworked Endpoint "Retrieve Self-employmnt Period Summary" `Now Available in Sandbox`**
-
-:confetti_ball: **Endpoint available for testing in Sandbox** `v1.7.1` `Documentation + Testable in Sandbox`
-  - **Retrieve Self-Employment Period Summary**
-
-</details>
-
 
 <details closed>
 <summary>
