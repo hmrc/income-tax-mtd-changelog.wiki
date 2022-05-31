@@ -2,6 +2,25 @@
 
 <details closed>
 <summary>
+ <b>31 May 2022</b>
+
+ - self-employment-business-api
+ </summary>
+
+#### self-employment-business-api
+
+🎉 **Reworked Endpoint "Retrieve Self-employmnt Period Summary" `Now Available in Sandbox`**
+
+:confetti_ball: **Endpoint available for testing in Sandbox** `v1.7.1` `Documentation + Testable in Sandbox`
+  - **Retrieve Self-Employment Period Summary**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-employment-business-api/1.0)
+
+</details>
+
+
+<details closed>
+<summary>
  <b>25 May 2022</b>
 
  - individual-business-eops-api
