@@ -12,13 +12,13 @@
 🎉 **New API Version - `v1.0` `Now Available in Sandbox`**
 
 :confetti_ball: **Endpoints available for testing in Sandbox** `v1.0` `Documentation + Testable in Sandbox`
-  - **Create or Amend a Self Employment Annual Summary**
-  - **Retrieve a Self Employment Annual Summary**
-  - **Delete a Self Employment Annual Summary**
-  - **Create a Self Employment Period Summary**
-  - **Amend a Self Employment Period Summary**
-  - **Retrieve a Self Employment Period Summary**
-  - **List Self Employment Period Summaries**
+  - **Retrieve a Self-Employment Annual Submission**
+  - **Create and Amend Self-Employment Annual Submission**
+  - **Delete a Self-Employment Annual Submission**
+  - **List Self-Employment Period Summaries**
+  - **Create a Self-Employment Period Summary**
+  - **Retrieve a Self-Employment Period Summary**
+  - **Amend a Self-Employment Period Summary**
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-employment-business-api/1.0)
 
