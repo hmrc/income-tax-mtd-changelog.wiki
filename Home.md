@@ -18,7 +18,7 @@
   - **Create a Self Employment Period Summary**
   - **Amend a Self Employment Period Summary**
   - **Retrieve a Self Employment Period Summary**
-  - **Retrieve a list of Self Employment Period Summaries**
+  - **List Self Employment Period Summaries**
 
 The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-employment-business-api/1.0)
 
