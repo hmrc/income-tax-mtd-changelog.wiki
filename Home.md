@@ -1,5 +1,28 @@
 # Income Tax (Making Tax Digital) Changelog
 
+<details closed>
+<summary>
+ <b>13 June 2022</b>
+
+ - self-employment-business-api
+ </summary>
+
+#### self-employment-business-api
+
+🎉 **New API Version - `v1.0` `Now Available in Sandbox`**
+
+:confetti_ball: **Endpoints available for testing in Sandbox** `v1.0` `Documentation + Testable in Sandbox`
+  - **Create or Amend a Self Employment Annual Summary**
+  - **Retrieve a Self Employment Annual Summary**
+  - **Delete a Self Employment Annual Summary**
+  - **Create a Self Employment Period Summary**
+  - **Amend a Self Employment Period Summary**
+  - **Retrieve a Self Employment Period Summary**
+  - **Retrieve a list of Self Employment Period Summaries**
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-employment-business-api/1.0)
+
+</details>
 
 <details closed>
 <summary>
