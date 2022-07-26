@@ -2,6 +2,26 @@
 
 <details closed>
 <summary>
+<b>26 July 2022</b>
+
+`Now Available in Production`
+
+New API versions:
+- individual-calculations-api `v3.0`
+
+</summary>
+
+#### individual-calculations-api v3.0 [documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-calculations-api/3.0)
+:wrench: **Updates to the following endpoint** `v3.0` `Available in Production`
+- List Self Assessment Tax Calculations
+- Trigger a Self Assessment Tax Calculation
+- Submit a Self Assessment Final Declaration
+- Retrieve a Self Assessment Tax Calculation
+
+</details>
+
+<details closed>
+<summary>
  <b>13 June 2022</b>
 
  - self-employment-business-api
