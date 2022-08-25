@@ -2,6 +2,28 @@
 
 <details closed>
 <summary>
+<b> 25 August 2022</b>
+
+`This change is available for testing in the Sandbox`
+
+- self-assessment-accounts-api
+
+</summary>
+
+#### self-assessment-accounts-api
+:wrench: **DUPLICATE_ID_NOT_ALLOWED Error code added**
+
+The "Create or Amend Coding Out underpayment and debt amounts" endpoint doesn't allow duplicate ID values in the request.
+Requests with duplicate IDs will now result in the DUPLICATE_ID_NOT_ALLOWED response error code.
+
+The documentation for this change can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-accounts-api/1.0)
+
+</details>
+
+***
+
+<details closed>
+<summary>
 <b>26 July 2022</b>
 
 `Now Available in Production`
