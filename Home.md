@@ -2,7 +2,7 @@
 <summary>
 <b> 14 October 2022</b>
 
-`This change is available for testing in the Sandbox`
+`These changes are now in production`
 
 - individuals-income-received-api
 
@@ -75,7 +75,11 @@ Added downstream error code TAX_YEAR_NOT_SUPPORTED (422)
 Updated vendor error message and description for RULE_TAX_YEAR_NOT_SUPPORTED
 
 </details>
+
+***
+
 <details closed>
+
 <summary>
 <b> 25 August 2022</b>
 
