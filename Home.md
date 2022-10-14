@@ -2,14 +2,11 @@
 
 </details>
 
-***
-
 <details closed>
 
 <summary>
 <b> 14 October 2022</b>
-
-`This change is available for testing in the Sandbox`
+`This change is available in production`
 
 - individuals-income-received-api
 
@@ -74,7 +71,6 @@ Updated vendor error message and description for RULE_TAX_YEAR_NOT_SUPPORTED
 
 <details closed>
 
-
 <summary>
 <b> 25 August 2022</b>
 
@@ -93,8 +89,6 @@ Requests with duplicate IDs will now result in the DUPLICATE_ID_NOT_ALLOWED resp
 The documentation for this change can be found on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-accounts-api/1.0)
 
 </details>
-
-***
 
 <details closed>
 <summary>
