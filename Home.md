@@ -1,5 +1,80 @@
 # Income Tax (Making Tax Digital) Changelog
+<summary>
+<b> 14 October 2022</b>
 
+`This change is available for testing in the Sandbox`
+
+- individuals-income-received-api
+
+</summary>
+
+#### individuals-income-received-api
+Create and amend UK dividends income annual summary & Create and Amend a UK savings account annual summary -
+
+Downstream Request URL changed specific for 23/24 tax year & newer only
+
+Downstream Tax Year format has changed (eg. 23-24)
+
+Changes to downstream errors:
+Renamed INVALID_TYPE(400)  to  INVALID_INCOMESOURCE_TYPE(400) 
+Renamed INVALID_TAXYEAR(400) to  INVALID_TAX_YEAR(400)
+Added INVALID_CORRELATIONID (400)
+Removed INVALID_PAYLOAD from 422 
+NOT_FOUND_INCOME_SOURCE  was previously a 403 code, this is now renamed to INCOME_SOURCE_NOT_FOUND and is now a 404 code
+Added INCOMPATIBLE_INCOME_SOURCE (422)
+Added TAX_YEAR_NOT_SUPPORTED (422)
+MISSING_CHARITIES_NAME_GIFT_AID was previously a 403 code, this is now a 422 code
+MISSING_GIFT_AID_AMOUNT was previously a 403 code, this is now a 422 code
+MISSING_CHARITIES_NAME_INVESTMENT was previously a 403 code, this is now a 422 code
+MISSING_INVESTMENT_AMOUNT was previously a 403 code, this is now a 422 code
+INVALID_ACCOUNTING_PERIOD was previously a 403 code, this is now a 422 code
+Removed NOT_FOUND (404)
+Updated vendor error message and description for TAX_YEAR_NOT_SUPPORTED
+Updated tax year format in downstream request mapping
+Downstream Request URL changed (specific for 23/24 tax year & newer only
+Downstream Tax Year format has changed (eg. 23-24)
+
+Retrieve UK dividends income annual summary & Retrieve UK savings account annual summary -
+
+Downstream Request URL changed specific for 23/24 tax year & newer only
+
+Downstream Tax Year format has changed (eg. 23-24)
+
+Changes to downstream errors:
+INVALID_TAXYEAR (400) changed to INVALID_TAX_YEAR
+Added INVALID_CORRELATION_ID (400)
+INVALID_INCOME_SOURCE (400) changed to INVALID_INCOMESOURCE_ID (400)
+Added INVALID_INCOMESOURCE_TYPE  (400)
+NOT_FOUND_PERIOD (404) renamed to SUBMISSION_PERIOD_NOT_FOUND
+NOT_FOUND_INCOME_SOURCE (404) there are currently 2 codes with different descriptions, there is now only 1 code renamed to INCOME_DATA_SOURCE_NOT_FOUND 
+Added new code TAX_YEAR_NOT_SUPPORTED (422)
+Updated vendor error message and description for TAX_YEAR_NOT_SUPPORTED
+
+Retrieve other employment income -
+
+Downstream Request URL changed specific for 23/24 tax year & newer only
+
+Downstream Tax Year format has changed (eg. 23-24)
+
+Changes to downstream errors:
+NO_DATA_FOUND (404) re-named to NOT_FOUND (404)
+Added TAX_YEAR_NOT_SUPPORTED (422)
+Updated vendor error message and description for RULE_TAX_YEAR_NOT_SUPPORTED
+
+Use the already existing taxYear parameter for TYS backend APIs as well.
+SchemePlanType was incorrect, EMI is now Enterprise Management Incentive instead of Equated Monthly Instalment 
+
+Delete other employment income - 
+
+Downstream Request URL changed specific for 23/24 tax year & newer only
+
+Downstream Tax Year format has changed (eg. 23-24)
+
+Changes to downstream errors:
+Added downstream error code TAX_YEAR_NOT_SUPPORTED (422)
+Updated vendor error message and description for RULE_TAX_YEAR_NOT_SUPPORTED
+
+</details>
 <details closed>
 <summary>
 <b> 25 August 2022</b>
