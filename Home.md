@@ -6,7 +6,8 @@
 
 <summary>
 <b> 14 October 2022</b>
-`This change is available in production`
+
+`These changes are available in production`
 
 - individuals-income-received-api
 
