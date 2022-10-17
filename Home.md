@@ -1,5 +1,43 @@
 # Income Tax (Making Tax Digital) Changelog
 
+<details closed>
+<summary>
+ <b>17 Oct 2022</b>
+
+ - property-business-api
+ </summary>
+
+#### property-business-api
+
+:confetti_ball: **New endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+
+  **Endpoints for Historic Furnished Holiday Lettings (FHL) UK Property Business Annual Submission:** 
+  - Retrieve a Historic Furnished Holiday Lettings (FHL) UK Property Business Annual Submission
+  - Create & Amend a Historic FHL UK Property Business Annual Submission
+  - Delete a Historic FHL Uk Property Business Annual Submission
+
+  **Endpoints for Historic Non-Furnished Holiday Lettings (Non-FHL) UK Property Business Annual Submission:** 
+  - Retrieve a Historic Non-FHL UK Property Business Annual Submission
+  - Create & Amend a Historic Non-FHL UK Property Business Annual Submission
+  - Delete a Historic Non-FHL UK Property Business Annual Submission
+
+  **Endpoints for Historic Furnished Holiday Lettings (Non-FHL) UK Property Income & Expenses Period Summary:** 
+  - Retrieve a Historic FHL UK Property Income & Expenses Period Summary
+  - Amend a Historic FHL UK Property Income & Expenses Period Summary
+  - Create a Historic FHL Property Income & Expenses Period Summary
+  - List Historic FHL Property Income & Expenses Period Summary
+
+  **Endpoints for Historic Non-Furnished Holiday Lettings (Non-FHL) UK Property Income & Expenses Period Summary:** 
+  - Retrieve a Historic non-FHL Property Income & Expenses Period Summary
+  - Amend a Historic non-FHL Property Income & Expenses Period Summary
+  - Create a Historic non-FHL Property Income & Expenses Period Summary
+  - List Historic FHL Property Income & Expenses Period Summary
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
+
+</details>
+
+
 </details>
 
 <details closed>
