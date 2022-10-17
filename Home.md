@@ -2,7 +2,7 @@
 
 <details closed>
 <summary>
- <b>17 Oct 2022</b>
+ <b>17 October 2022</b>
 
  - property-business-api
  </summary>
@@ -21,7 +21,7 @@
   - Create & Amend a Historic Non-FHL UK Property Business Annual Submission
   - Delete a Historic Non-FHL UK Property Business Annual Submission
 
-  **Endpoints for Historic Furnished Holiday Lettings (Non-FHL) UK Property Income & Expenses Period Summary:** 
+  **Endpoints for Historic Furnished Holiday Lettings (FHL) UK Property Income & Expenses Period Summary:** 
   - Retrieve a Historic FHL UK Property Income & Expenses Period Summary
   - Amend a Historic FHL UK Property Income & Expenses Period Summary
   - Create a Historic FHL Property Income & Expenses Period Summary
