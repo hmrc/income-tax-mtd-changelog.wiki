@@ -45,7 +45,7 @@ The updates can be found in the documentation on the [developer hub](https://dev
 <summary>
 <b> 14 October 2022</b>
 
-`These changes are available in production`
+`These changes are available for testing in Sandbox`
 
 - individuals-income-received-api
 
