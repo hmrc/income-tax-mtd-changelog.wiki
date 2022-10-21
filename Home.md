@@ -1,4 +1,26 @@
 # Income Tax (Making Tax Digital) Changelog
+<details closed>
+<summary>
+ <b>21 October 2022</b>
+
+ - individuals-reliefs-api
+ </summary>
+
+#### individuals-reliefs-api
+
+:confetti_ball: **New endpoints available for testing in Sandbox** `v1.0` `Documentation + Testable in Sandbox`
+
+  **Endpoints for Charitable Giving:** 
+  - Create & Amend Charitable Giving Tax Relief for a Tax Year
+  - Retrieve Charitable Giving Tax Relief for a Tax Year
+  - Delete Charitable Giving Tax Relief for a Tax Year
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individuals-reliefs-api/1.0)
+
+</details>
+
+
+</details>
 
 <details closed>
 <summary>
