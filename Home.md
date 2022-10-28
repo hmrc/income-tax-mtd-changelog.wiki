@@ -6,6 +6,26 @@
 <summary>
  <b>28 October 2022</b>
 
+ - individuals-expenses-api
+ </summary>
+
+#### individuals-expenses-api
+
+:confetti_ball: **New endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+
+  **Endpoints for individuals-expenses-api:** 
+  - Delete Employment Expenses
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-accounts-api/2.0)
+
+</details>
+
+<details closed>
+
+
+<summary>
+ <b>28 October 2022</b>
+
  - self-assessment-accounts-api
  </summary>
 
