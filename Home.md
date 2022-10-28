@@ -1,9 +1,8 @@
 # Income Tax (Making Tax Digital) Changelog
-<details closed>
 
 </details>
 
-
+<details closed>
 <summary>
  <b>28 October 2022</b>
 
