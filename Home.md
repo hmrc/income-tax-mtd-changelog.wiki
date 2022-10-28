@@ -3,7 +3,7 @@
 
 </details>
 
-<details closed>
+
 <summary>
  <b>28 October 2022</b>
 
