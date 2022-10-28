@@ -22,6 +22,8 @@ The updates can be found in the documentation on the [developer hub](https://dev
 
 </details>
 
+<details closed>
+
 <summary>
  <b>21 October 2022</b>
 
