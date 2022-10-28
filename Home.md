@@ -1,5 +1,28 @@
 # Income Tax (Making Tax Digital) Changelog
 <details closed>
+
+</details>
+
+<details closed>
+<summary>
+ <b>28 October 2022</b>
+
+ - self-assessment-accounts-api
+ </summary>
+
+#### self-assessment-accounts-api
+
+:confetti_ball: **New endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+
+  **Endpoints for self-assessment-accounts-api:** 
+  - Retrieve History of a Self Assessment Charge
+  - Retrieve Self Assessment Balance & Transactions
+  - List Self Assessment Payments & Allocation Details
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-accounts-api/2.0)
+
+</details>
+
 <summary>
  <b>21 October 2022</b>
 
