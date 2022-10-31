@@ -13,14 +13,15 @@ New `taxYear` query parameter for a small number of APIs, now available for test
 
 The following API endpoints are affected and available for testing:
 
-**[Self-Employment Business](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-employment-business-api/1.0)**
+**[Self-Employment Business](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-employment-business-api/1.0):**
  - List self-employment period summaries
  - Retrieve a self-employment period summary
 
-**[CIS Deductions](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/cis-deductions-api/1.0)**
+**[CIS Deductions](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/cis-deductions-api/1.0):**
  - Delete CIS deductions for a subcontractor 
 
 Click the above links for the API developer documentation.
+--
 
 </details>
 
