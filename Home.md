@@ -4,19 +4,23 @@
 
 <details closed>
 <summary>
- <b>28 October 2022</b>
+ <b>31 October 2022</b>
 
- - individuals-expenses-api
- </summary>
+ - New `taxYear` query parameter for a small number of APIs
+</summary>
 
-#### individuals-expenses-api
+New `taxYear` query parameter for a small number of APIs, now available for testing in Sandbox. This parameter will be required from tax years 2023-24 onwards, but should not be included for tax years prior to that.
 
-:confetti_ball: **New endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+The following API endpoints are affected and available for testing:
 
-  **Endpoints for individuals-expenses-api:** 
-  - Delete Employment Expenses
+**[Self-Employment Business](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-employment-business-api/1.0)**
+ - List self-employment period summaries
+ - Retrieve a self-employment period summary
 
-The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-accounts-api/2.0)
+**[CIS Deductions](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/cis-deductions-api/1.0)**
+ - Delete CIS deductions for a subcontractor 
+
+Click the above links for the API developer documentation.
 
 </details>
 
