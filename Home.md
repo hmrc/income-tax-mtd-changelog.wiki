@@ -21,7 +21,6 @@ The following API endpoints are affected and available for testing:
  - Delete CIS deductions for a subcontractor 
 
 Click the above links for the API developer documentation.
---
 
 </details>
 
