@@ -3,6 +3,26 @@
 </details>
 
 <details closed>
+
+<summary>
+ <b>14 November 2022</b>
+
+ - self-assessment-biss-api
+ </summary>
+
+#### self-assessment-biss-api
+
+:confetti_ball: **New endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+
+  **Endpoints for self-assessment-biss-api:** 
+  - Retrieve a Business Income Source Summary
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/self-assessment-biss-api/2.0)
+
+</details>
+
+<details closed>
+
 <summary>
  <b>31 October 2022</b>
 
