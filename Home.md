@@ -1,5 +1,30 @@
 # Income Tax (Making Tax Digital) Changelog
 
+
+</details>
+
+<details closed>
+
+<summary>
+ <b>15 November 2022</b>
+
+ - property-business-api
+ </summary>
+
+#### property-business-api
+
+:confetti_ball: **New endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+
+  **Endpoints for property-business-api:** 
+  - Create a Foreign Property Income & Expenses Period Summary 
+  - Amend a Foreign Property Income & Expenses Period Summary
+ 
+  - Create a UK Property Income & Expenses Period Summary 
+  - Amend a UK Property Income & Expenses Period Summary
+
+
+The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
+
 </details>
 
 <details closed>
