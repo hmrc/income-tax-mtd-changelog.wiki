@@ -3,28 +3,6 @@
 </details>
 
 <details closed>
-<summary>
- <b>16 November 2022</b>
-
- - New `taxYear` query parameter for a small number of APIs
-</summary>
-
-New `taxYear` query parameter for a small number of APIs, now available for testing in Sandbox. This parameter will be required from tax years 2023-24 onwards, but should not be included for tax years prior to that.
-
-The following API endpoints are affected and available for testing:
-
-**[Property Business](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)**
-  - Create a Foreign Property Income & Expenses Period Summary 
-  - Amend a Foreign Property Income & Expenses Period Summary
- 
-  - Create a UK Property Income & Expenses Period Summary 
-  - Amend a UK Property Income & Expenses Period Summary
-
-Click the above link for the API developer documentation.
-
-</details>
-
-<details closed>
 
 <summary>
  <b>14 November 2022</b>
