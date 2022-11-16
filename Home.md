@@ -1,29 +1,26 @@
 # Income Tax (Making Tax Digital) Changelog
 
-
 </details>
 
 <details closed>
-
 <summary>
- <b>15 November 2022</b>
+ <b>16 November 2022</b>
 
- - property-business-api
- </summary>
+ - New `taxYear` query parameter for a small number of APIs
+</summary>
 
-#### property-business-api
+New `taxYear` query parameter for a small number of APIs, now available for testing in Sandbox. This parameter will be required from tax years 2023-24 onwards, but should not be included for tax years prior to that.
 
-:confetti_ball: **New endpoints available for testing in Sandbox** `v2.0` `Documentation + Testable in Sandbox`
+The following API endpoints are affected and available for testing:
 
-  **Endpoints for property-business-api:** 
+**[Property Business](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)**
   - Create a Foreign Property Income & Expenses Period Summary 
   - Amend a Foreign Property Income & Expenses Period Summary
  
   - Create a UK Property Income & Expenses Period Summary 
   - Amend a UK Property Income & Expenses Period Summary
 
-
-The updates can be found in the documentation on the [developer hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/property-business-api/2.0)
+Click the above link for the API developer documentation.
 
 </details>
 
