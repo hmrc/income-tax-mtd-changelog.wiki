@@ -1,5 +1,134 @@
 # Income Tax (Making Tax Digital) Changelog
 
+***
+
+### 1 December 2022
+
+The following changes were made to sandbox.
+
+#### individual-calculations-api `v3.0`
+For endpoint:
+* `List Self Assessment Tax Calculations`
+  * _RULE_TAX_YEAR_NOT_SUPPORTED_ description and message updated to indicate that there could be a maximum as well as a minimum supported tax year.
+  * taxYear query parameter description updated to clarify that calculations from a single tax year are returned with the default as the current tax year.
+
+For endpoint:
+* `Retrieve a Self Assessment Tax Calculation`
+  * _RULE_TAX_YEAR_NOT_SUPPORTED_ description and message updated to indicate that the endpoint 
+returns calculations from a single tax year, which by default is the current tax year.
+
+For endpoint:
+* `Trigger a Self Assessment Tax Calculation`
+  * _RULE_TAX_YEAR_NOT_SUPPORTED_ description and message updated to indicate that there could be a maximum as well as a minimum supported tax year.
+  * New error codes added applicable to tax years from 2023-24:
+_RULE_INCOME_SOURCES_CHANGED_, _RULE_RESIDENCY_CHANGED_, _RULE_TAX_YEAR_NOT_ENDED_, 
+_RULE_RECENT_SUBMISSIONS_EXIST_,
+_RULE_CALCULATION_IN_PROGRESS_, and _RULE_BUSINESS_VALIDATION_FAILURE_.
+  * New Gov-Test-Scenario header values added to support new errors.
+
+
+#### self-employment-business api `v1.0`
+
+For endpoints:
+* `Delete Self-Employment Annual Submission`
+* `Create and Amend Self-Employment Annual Submission`
+* and `Retrieve a Self-Employment Annual Submission`
+  * _RULE_TAX_YEAR_NOT_SUPPORTED_ description and message updated to indicate that there could be a maximum as well as a minimum supported tax year.
+    
+For endpoint:
+* `Create Self-Employment Period Summary`
+  * New error codes added applicable to tax years from 2023-24: _RULE_TAX_YEAR_NOT_SUPPORTED_, _RULE_DUPLICATE_SUBMISSION_.
+  * New Gov-Test-Scenario header values added to support new errors.
+
+For endpoint:
+* `Amend Self-Employment Period Summary`
+  * New _taxYear_ query parameter added that must be supplied only for tax years from 2023-24.
+  * New error codes added applicable to tax years from 2023-24: 
+_RULE_TAX_YEAR_NOT_SUPPORTED_, _FORMAT_TAX_YEAR_, _RULE_TAX_YEAR_RANGE_INVALID_.
+  * New error codes added applicable to tax years earlier than 2023-24: _INVALID_TAX_YEAR_PARAMETER_.
+  * New Gov-Test-Scenario header values added to support new errors.
+
+
+#### property-business-api `v2.0`
+
+For endpoints:
+* `Create and Amend a Foreign Property Annual Submission`
+* `Create and Amend a UK Property Business Annual Submission`
+* `Retrieve a Foreign Property Annual Submission`
+* `Retrieve a UK Property Business Annual Submission`
+* `Create a Foreign Property Income & Expenses Period Summary`
+* `Create a UK Property Income & Expenses Period Summary`
+* `Amend a Foreign Property Income & Expenses Period Summary`
+* `Amend a UK Property Income & Expenses Period Summary`
+* `List Property Income & Expenses Period Summaries`
+* `Retrieve a Foreign Property Income & Expenses Period Summary`
+* `Retrieve a UK Property Income & Expenses Period Summary`
+* and `Delete a Property Annual Submission`
+  * _RULE_TAX_YEAR_NOT_SUPPORTED_ description and message updated to indicate that there could be a maximum as well as a minimum supported tax year.
+
+
+#### self-assessment-biss-api `v2.0`
+
+For endpoint:
+* `Retrieve a Business Income Source Summary`
+  * _RULE_TAX_YEAR_NOT_SUPPORTED_ description and message updated to indicate that there could be a maximum as well as a minimum supported tax year.
+
+
+#### individuals-business-eops-api `v2.0`
+
+For endpoint:
+* `Submit End of Period Statement for a Business`
+  * For tax years from 2023-24 a generic _RULE_BUSINESS_VALIDATION_FAILURE_ can occur without an errorId.
+  * New error codes added applicable to tax years from 2023-24: _RULE_TAX_YEAR_NOT_SUPPORTED_.
+  * New Gov-Test-Scenario header values added to support new errors.
+
+
+#### individual-losses-api `v3.0`
+
+For endpoint:
+* `List Loss Claims`
+  * _RULE_TAX_YEAR_NOT_SUPPORTED_ description and message updated to indicate that there could be a maximum as well as a minimum supported tax year.
+  * _taxYearClaimedFor_ is mandatory for returning data related to tax years from 2023-24.
+
+For endpoint:
+* `List Brought Forward Losses`
+  * _RULE_TAX_YEAR_NOT_SUPPORTED_ description and message updated to indicate that there could be a maximum as well as a minimum supported tax year.
+  * _taxYearBroughtForwardFrom_ is mandatory for returning data related to tax years from 2023-24.
+
+
+#### self-assessment-bsas-api `v3.0`
+
+For endpoints:
+* `Submit Foreign Property Accounting Adjustments`
+* `Submit UK Property Accounting Adjustments`
+* and `Submit Self-Employment Accounting Adjustments`
+  * New _taxYear_ query parameter added that must be supplied only for tax years from 2023-24.
+  * New error codes added applicable to tax years from 2023-24:
+    _RULE_TAX_YEAR_NOT_SUPPORTED_, _FORMAT_TAX_YEAR_, _RULE_TAX_YEAR_RANGE_INVALID_.
+  * New error codes added applicable to tax years earlier than 2023-24: _INVALID_TAX_YEAR_PARAMETER_.
+  * New Gov-Test-Scenario header values added to support new errors.
+
+For endpoint:
+* `Trigger a Business Source Adjustable Summary`
+  * New error codes added applicable to tax years from 2023-24: _RULE_TAX_YEAR_NOT_SUPPORTED_.
+  * New Gov-Test-Scenario header values added to support new errors.
+
+For endpoint:
+* `List Business Source Adjustable Summaries`
+  * _RULE_TAX_YEAR_NOT_SUPPORTED_ description and message updated to indicate that there could be a maximum as well as a minimum supported tax year.
+
+For endpoints:
+* `Retrieve a Foreign Property Business Source Adjustable Summary`
+* `Retrieve a Self-Employment Business Source Adjustable Summary`
+* and `Retrieve a UK Property Business Source Adjustable Summary`
+  * New _taxYear_ query parameter added that must be supplied only for tax years from 2023-24.
+  * New error codes added applicable to tax years from 2023-24:
+    _RULE_TAX_YEAR_NOT_SUPPORTED_, _FORMAT_TAX_YEAR_, _RULE_TAX_YEAR_RANGE_INVALID_.
+  * New error codes added applicable to tax years earlier than 2023-24: _INVALID_TAX_YEAR_PARAMETER_.
+  * New Gov-Test-Scenario header values added to support new errors.
+
+***
+
 </details>
 
 <details closed>
