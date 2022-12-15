@@ -2,6 +2,12 @@
 
 ***
 
+## 15 December 2022
+
+### property-business-api `v2.0`
+
+* Update the API documentation to clarify usage of "historic" endpoints.
+
 ## 14 December 2022
 
 The following changes were made to production.
@@ -36,7 +42,7 @@ The following Historic FHL and non-FHL UK Property Business endpoints are now av
 * `Retrieve a Historic Non-FHL UK Property Income & Expenses Period Summary`
 * `Amend a Historic Non-FHL UK Property Income & Expenses Period Summary`
 
-### individuals-income-received-api `v1.0
+### individuals-income-received-api `v1.0`
 
 The following Dividends and Savings Income endpoints are now available:
 
