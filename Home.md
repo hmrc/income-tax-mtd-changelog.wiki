@@ -2,7 +2,80 @@
 
 ***
 
-### 1 December 2022
+## 14 December 2022
+
+The following changes were made to production.
+
+### self-assessment-accounts-api `v2.0`
+
+The following endpoints are now available:   
+
+* `Retrieve History of a Self Assessment Charge`
+* `Retrieve Self Assessment Balance and Transactions`
+* `List Self Assessment Payments & Allocation Details`
+* `Retrieve Coding Out underpayments and debt amounts`
+* `Create or Amend Coding out underpayment and debt amounts`
+* `Delete Coding Out underpayments and debt amounts`
+
+### property-business-api `v2.0`
+
+The following endpoints are now available:
+
+* `Retrieve a Historic FHL UK Property Business Annual Submission`
+* `Create and Amend a Historic FHL UK Property Business Annual Submission`
+* `Delete a Historic FHL UK Property Business Annual  Submission`
+* `Retrieve a Historic Non-FHL UK Property Business Annual Submission`
+* `Create and Amend a Historic Non-FHL UK Property Business Annual Submission`
+* `Delete a Historic Non-FHL UK Property Business Annual  Submission`
+* `List Historic FHL UK Property Income & Expenses Period Summary`
+* `Create a Historic FHL UK Property Income & Expenses Period Summary`
+* `Retrieve a Historic FHL UK Property Income & Expenses Period Summary`
+* `Amend a Historic FHL UK Property Income & Expenses Period Summary`
+* `List Historic Non-FHL UK Property Income & Expenses Period Summary`
+* `Create a Historic Non-FHL UK Property Income & Expenses Period Summary`
+* `Retrieve a Historic Non-FHL UK Property Income & Expenses Period Summary`
+* `Amend a Historic Non-FHL UK Property Income & Expenses Period Summary`
+
+### individuals-income-received-api `v1.0
+
+The following endpoints are now available:
+
+* `Retrieve Dividends Income`
+* `Create and Amend Dividends Income`
+* `Delete Dividends Income`
+* `Create and Amend Savings Income`
+* `Retrieve Savings Income`
+* `Delete Savings Income`
+* `List All UK Savings Accounts`
+* `Add a UK Savings Account`
+
+
+
+
+### individuals-reliefs-api `v1.0`
+
+The following endpoints are now available:
+
+* `Retrieve Charitable Giving Tax Relief`
+* `Create and Amend Charitable Giving Tax Relief`
+* `Delete Charitable Giving Tax Relief`
+
+
+
+
+### self-employment-business-api `v1.0`
+
+The following endpoints are now available:
+
+* `Retrieve a Self-Employment Annual Submission`
+* `Create and Amend a Self-Employment Annual Submission`
+* `Delete a Self-Employment Annual Summary`
+* `List Self-Employment Period Summaries`
+* `Create a Self-Employment Period Summary`
+* `Retrieve a Self-Employment Period Summary`
+* `Amend a Self-Employment Period Summary`
+
+## 1 December 2022
 
 The following changes were made to sandbox.
 
