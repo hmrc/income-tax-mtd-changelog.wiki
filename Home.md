@@ -8,7 +8,7 @@ The following changes were made to production.
 
 ### self-assessment-accounts-api `v2.0`
 
-The following endpoints are now available:   
+The following Payments & Liabilities and Coding our Underpayments and Debts endpoints are now available:   
 
 * `Retrieve History of a Self Assessment Charge`
 * `Retrieve Self Assessment Balance and Transactions`
@@ -19,7 +19,7 @@ The following endpoints are now available:   
 
 ### property-business-api `v2.0`
 
-The following endpoints are now available:
+The following Historic FHL and non-FHL UK Property Business endpoints are now available:
 
 * `Retrieve a Historic FHL UK Property Business Annual Submission`
 * `Create and Amend a Historic FHL UK Property Business Annual Submission`
@@ -38,7 +38,7 @@ The following endpoints are now available:
 
 ### individuals-income-received-api `v1.0
 
-The following endpoints are now available:
+The following Dividends and Savings Income endpoints are now available:
 
 * `Retrieve Dividends Income`
 * `Create and Amend Dividends Income`
@@ -54,7 +54,7 @@ The following endpoints are now available:
 
 ### individuals-reliefs-api `v1.0`
 
-The following endpoints are now available:
+The following Charitable Givings endpoints are now available:
 
 * `Retrieve Charitable Giving Tax Relief`
 * `Create and Amend Charitable Giving Tax Relief`
