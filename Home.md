@@ -2,6 +2,12 @@
 
 ***
 
+## 21 December 2022
+
+### self-assessment-accounts-api `v1.0` and `v2.0`
+
+* Minor re-wording of the Coding Out endpoint descriptions in the API documentation.
+
 ## 15 December 2022
 
 ### property-business-api `v2.0`
