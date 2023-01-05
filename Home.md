@@ -6,10 +6,10 @@
 
 ### individual-calculations-api `v3.0`
 
-* `NICs Threshold Change - Added new field underLowerProfitThreshold to section calculation.taxCalculation.nics.class2Nics.`
-* `CL218  - Added totalAllowancesAndDeductions field Path: calculation.endOfYearEstimate.totalAllowancesAndDeductions.`
-* `CL249  - Added totalBasicRateExtension, giftAidRelief, pensionContributionReliefs new field Path: calculation.reliefs.basicRateExtension.`
-* `SDP054 - Added offPayrollWorker (OPW) flag for API#1885. Path: calculation.employmentAndPensionsIncome.employmentAndPensionsIncomeDetail.`
+* NICs Threshold Change - Added new field underLowerProfitThreshold to section calculation.taxCalculation.nics.class2Nics.
+* CL218  - Added totalAllowancesAndDeductions field Path: calculation.endOfYearEstimate.totalAllowancesAndDeductions.
+* CL249  - Added totalBasicRateExtension, giftAidRelief, pensionContributionReliefs new field Path: calculation.reliefs.basicRateExtension.
+* SDP054 - Added offPayrollWorker (OPW) flag for API#1885. Path: calculation.employmentAndPensionsIncome.employmentAndPensionsIncomeDetail.
 
 
 ## 21 December 2022
