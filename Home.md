@@ -6,6 +6,8 @@
 
 ### individual-calculations-api `v3.0`
 
+`Retrieve a Self Assessment Tax Calculation`
+
 * Added new field underLowerProfitThreshold to section calculation.taxCalculation.nics.class2Nics.
 * Added totalAllowancesAndDeductions field Path: calculation.endOfYearEstimate.totalAllowancesAndDeductions.
 * Added totalBasicRateExtension, giftAidRelief, pensionContributionReliefs new field Path: calculation.reliefs.basicRateExtension.
