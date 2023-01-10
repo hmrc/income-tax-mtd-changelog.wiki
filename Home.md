@@ -2,6 +2,32 @@
 
 ***
 
+## 9th January 2023
+
+#### individual-calculations-api, individual-business-eops-api, and self-assessment-accounts-api
+
+**✂️ Deprecation of API versions** `API version Deprecation` `Deployed to Production`
+* The following API versions have been deprecated:
+
+  #### individual-calculations-api
+   * **Individual Calculations API V2.0**
+
+  #### individuals-business-eops-api
+   * **Individual Business End of Period API V1.0**
+
+These deprecated versions cannot be subscribed to any longer. However, they can be called if the subscription was made before this status change. 
+
+
+**✂️ Deprecation of API versions** `API version Deprecation` `Deployed to Sandbox`
+* The following API versions have been deprecated:
+
+  #### self-assessment-accounts-api
+   * **Self Assessment Accounts API V1.0**
+
+These deprecated versions cannot be subscribed to any longer. However, they can be called if the subscription was made before this status change. 
+
+
+
 ## 5th January 2023
 
 ### individual-calculations-api `v3.0`
