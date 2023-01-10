@@ -2,6 +2,72 @@
 
 ***
 
+## 10th January 2023
+
+The following changes were made to sandbox.
+
+For the following endpoints, some error response status codes have been corrected from 403 Forbidden to 400 Bad Request:
+
+* cis-deductions-api v1.0
+  * Amend CIS Deductions For Subcontractor
+  * Create CIS Deductions For Subcontractor
+  * Retrieve CIS Deductions For Subcontractor
+* individual-calculations-api v3.0
+  * Submit a Self Assessment Final Declaration
+  * Trigger a Self Assessment Tax Calculation
+* individual-losses-api v1.0
+  * Amend a Brought Forward Loss Amount
+  * Create a Brought Forward Loss
+  * Create a Loss Claim
+  * Delete a Brought Forward Loss
+* individuals-business-eops-api v2.0
+  * Submit End of Period Statement for a Business
+* individuals-disclosures-api v1.0
+  * Create and Amend Disclosures
+  * Create Marriage Allowance Claim
+  * Delete Disclosures
+* individuals-income-received-api v1.0
+  * Add a UK Savings Account
+  * Create and Amend ‘Report and Pay Capital Gains Tax on Property’ Overrides (PPD)
+  * Ignore Employment
+  * Unignore Employment
+* individuals-reliefs-api v1.0
+  * Create and Amend Other Reliefs
+* individuals-state-benefits-api v1.0
+  * Create State Benefit
+  * Ignore State Benefit
+  * Unignore State Benefit
+* obligations-api v1.0
+  * Retrieve Income Tax (Self Assessment) Crystallisation Obligations
+  * Retrieve Income Tax (Self Assessment) End of Period Statement Obligations
+  * Retrieve Income Tax (Self Assessment) Income and Expenditure Obligations
+* self-assessment-biss-api v2.0
+  * Retrieve a Business Income Source Summary
+* self-assessment-bsas-api v3.0
+  * Submit Foreign Property Accounting Adjustments
+  * Submit Self-Employment Accounting Adjustments 
+  * Submit UK Property Accounting Adjustments
+  * Trigger a Business Source Adjustable Summary
+
+## 10th January 2023
+
+The following changes were made to sandbox.
+
+For the following APIs, the RULE_TAX_YEAR_NOT_SUPPORTED description and message have been updated to indicate that there could be a maximum as well as a minimum supported tax year:
+
+* individuals-charges-api v1.0
+* individuals-expenses-api v1.0
+* individuals-income-received-api v1.0
+* individuals-reliefs-api v1.0
+* individuals-state-benefits-api v1.0
+* other-deductions-api v1.0
+* self-assessment-accounts-api v2.0
+
+### individuals-expenses-api `v1.0`
+
+For endpoint `Create And Amend Other Expenses`:
+* Update endpoint name to include ‘create’.
+
 ## 9th January 2023
 
 #### individual-calculations-api, individual-business-eops-api, and self-assessment-accounts-api
