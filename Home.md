@@ -2,6 +2,13 @@
 
 ***
 
+## 17th January 2023
+
+The changelog is now being maintained at [this page](https://github.com/hmrc/income-tax-mtd-changelog), where all future updates will appear.
+
+This wiki page will be kept here for reference.
+
+
 ## 10th January 2023
 
 The following changes were made to sandbox.
