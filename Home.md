@@ -18,6 +18,7 @@ The following changes are now available in Sandbox:
 - Existing valid requests remain unaffected and continue to succeed
 - The new error improves error reporting and is not a breaking change
 
+---
 
 ### 1 May 2024
 
