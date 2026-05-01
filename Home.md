@@ -6,6 +6,19 @@
 
 This wiki page is an archive of older changelog entries for reference.
 
+### 1 May 2026 
+
+The following changes are now available in Sandbox:
+
+### Endpoint affected: Create CIS Deductions for Subcontractor
+
+
+- Validation is implemented for the contractorName using a regex pattern
+- The new validation error FORMAT_CONTRACTOR_NAME is introduced and returned consistently with existing error handling patterns
+- Existing valid requests remain unaffected and continue to succeed
+- The new error improves error reporting and is not a breaking change
+
+
 ### 1 May 2024
 
 The following change is now available in Sandbox:
@@ -4805,3 +4818,4 @@ The documentation for these new resources can be found on the [developer hub](ht
 <hr />
 
 [Archive of changelog updates prior to 16th June 2021](https://github.com/hmrc/income-tax-mtd-changelog/wiki/Archive-of-changelog-updates-prior-to-16th-June-2021)
+***
